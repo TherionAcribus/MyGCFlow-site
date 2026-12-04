@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MyGCFlow · vos géocaches en carte animée</title>
-  <meta name="description" content="MyGCFlow rejoue vos géocaches trouvées, vos étapes Adventure Lab et vos DNF sur une carte, jour après jour, dans le thème de votre choix, enregistre l'animation en vidéo et fait le bilan en graphiques. Application gratuite pour Windows et Linux, en version alpha.">
+  <meta name="description" content="MyGCFlow rejoue vos géocaches trouvées, vos étapes Adventure Lab et vos DNF sur une carte, jour après jour — ou une journée, des vacances, cache par cache —, dans le thème de votre choix, enregistre l'animation en vidéo et fait le bilan en graphiques. Application gratuite pour Windows et Linux, en version alpha.">
   <meta name="theme-color" content="#082747">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="MyGCFlow">
-  <meta property="og:description" content="Vos géocaches trouvées et vos étapes Adventure Lab, rejouées sur une carte, enregistrées en vidéo et mises en graphiques.">
+  <meta property="og:description" content="Vos géocaches trouvées et vos étapes Adventure Lab, rejouées sur une carte jour après jour ou cache par cache, enregistrées en vidéo et mises en graphiques.">
   <!-- og:image demande une URL absolue : l'ajouter quand le domaine du site sera connu,
        avec assets/img/mygcflow-social-1280x640.png -->
   <link rel="alternate" hreflang="en" href="en.html">
@@ -37,6 +37,7 @@
         <a href="#principe">Principe</a>
         <a href="#themes">Thèmes</a>
         <a href="#reglages">Réglages</a>
+        <a href="#parcours">Parcours</a>
         <a href="#evolution">Évolution</a>
         <a href="#statistiques">Statistiques</a>
         <a href="#video">Vidéo</a>
@@ -54,13 +55,14 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-text">
-          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version alpha · Windows et Linux</p>
+          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version 0.1 · Windows et Linux</p>
           <h1>Vos géocaches, rejouées sur une&nbsp;carte.</h1>
           <p class="lead">
             MyGCFlow lit votre Pocket Query «&nbsp;My&nbsp;Finds&nbsp;» et fait réapparaître vos caches
             — et vos étapes Adventure Lab si vous le souhaitez — jour après jour, dans le thème
-            de votre choix. Vous pouvez ensuite exporter l'animation en vidéo, et faire le bilan
-            de vos trouvailles en graphiques.
+            de votre choix. Une sortie ou des vacances peuvent aussi se rejouer cache par cache,
+            dans l'ordre de votre passage. Exportez ensuite l'animation en vidéo, et faites le
+            bilan de vos trouvailles en graphiques.
           </p>
           <div class="actions">
             <a class="btn" href="#telecharger">Télécharger</a>
@@ -130,7 +132,9 @@
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>
           <span>
             Vos données restent sur votre ordinateur. L'application tourne en local et s'ouvre dans votre
-            navigateur&nbsp;; seules les tuiles du fond de carte viennent d'Internet. Vos logs sont relus
+            navigateur&nbsp;; seules les tuiles du fond de carte viennent d'Internet. Si vous activez les
+            itinéraires réels d'un parcours, les positions de ses étapes sont envoyées au service de calcul
+            d'itinéraire choisi. Vos logs sont relus
             par un favori dans votre propre navigateur, puis envoyés directement à l'application. Pour les Lab Caches,
             la récupération des positions n'échange avec le service public lab2gpx que des identifiants
             d'Adventures — jamais d'identifiant de compte — et se désactive dans les options.
@@ -155,10 +159,10 @@
         </figure>
 
         <ul class="points reveal">
-          <li><strong>Quatre pages</strong>, depuis l'en-tête&nbsp;: Mes Géocaches, Évolution, Mes poses et Statistiques.</li>
+          <li><strong>Cinq pages</strong>, depuis l'en-tête&nbsp;: Mes Géocaches, Évolution, Mes poses, Parcours et Statistiques.</li>
           <li><strong>Des onglets dans l'ordre du travail</strong>&nbsp;: Données, Style, Animation &amp; vidéo, puis Stats, Images et Zones pour habiller la carte.</li>
           <li><strong>Lecture toujours à portée</strong>&nbsp;: prévisualiser, exporter, mettre en pause ou arrêter depuis la barre du haut, et une barre de chronologie pour aller au jour voulu.</li>
-          <li><strong>Plusieurs dispositions d'écran</strong> et le plein écran, une interface claire ou sombre, en français ou en anglais, avec un mode d'emploi intégré.</li>
+          <li><strong>Plusieurs dispositions d'écran</strong> et le plein écran, une interface claire ou sombre, en français, en anglais ou en allemand, avec un mode d'emploi intégré.</li>
         </ul>
       </div>
     </section>
@@ -214,7 +218,7 @@
           <article class="card reveal">
             <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></g></svg>
             <h3>Fonds de carte</h3>
-            <p>OpenStreetMap, Toner clair ou sombre, aquarelle, ou une carte vectorielle dont vous choisissez les couleurs et l'épaisseur des traits.</p>
+            <p>OpenStreetMap, Toner clair ou sombre, aquarelle, relief, randonnée, le Plan IGN en France — avec estompage et courbes de niveau en option —, ou une carte vectorielle dont vous choisissez les couleurs et l'épaisseur des traits.</p>
           </article>
           <article class="card reveal">
             <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="8" r="3"/><path d="M17 5l3.5 6h-7zM5 16h5v5H5z"/><circle cx="17" cy="18" r="2.5"/></g></svg>
@@ -315,7 +319,7 @@
 
         <article class="split reveal">
           <div class="split-text">
-            <h3>Vos territoires en couleurs <span class="tag">Nouveau</span></h3>
+            <h3>Vos territoires en couleurs</h3>
             <p>
               Les pays, régions ou départements se colorent au fil de vos trouvailles, sur la carte
               et dans la vidéo. La couleur suit le nombre de trouvailles ou leur densité, les
@@ -337,8 +341,58 @@
       </div>
     </section>
 
+    <!-- Parcours -->
+    <section id="parcours" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Une journée ou des vacances, cache par cache <span class="tag">Nouveau</span></h2>
+        <p class="section-lead reveal">
+          La page «&nbsp;Parcours&nbsp;» rejoue une sortie ou un séjour dans l'ordre de votre passage&nbsp;:
+          le géocacheur va d'étape en étape, l'heure avance, et chaque cache apparaît à son arrivée.
+        </p>
+
+        <figure class="shot reveal">
+          <div class="shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <img src="assets/img/app/interface-parcours.webp" width="1440" height="900" loading="lazy"
+               alt="Capture de la page Parcours de MyGCFlow : à gauche, une carte du lac d'Annecy avec vingt étapes numérotées ; à droite, le parcours « Trois jours au lac d'Annecy » et la liste des étapes du samedi, avec leur heure estimée et le trajet à pied entre elles.">
+          <figcaption>Un séjour de trois jours et ses vingt étapes. Capture réalisée avec des caches fictives.</figcaption>
+        </figure>
+
+        <article class="split reveal">
+          <div class="split-text">
+            <h3>Un ordre et des heures reconstruits</h3>
+            <p>
+              Le fichier «&nbsp;My&nbsp;Finds&nbsp;» ne donne ni l'heure ni l'ordre réels de vos trouvailles.
+              MyGCFlow les déduit de l'ordre de saisie de vos logs, de l'heure de vos étapes Lab et de
+              la géographie, et marque d'un «&nbsp;≈&nbsp;» les heures estimées.
+            </p>
+            <p>
+              Vous corrigez ce qu'il ne peut pas deviner&nbsp;: déplacer une étape, épingler une heure,
+              exclure une cache, poser un parking, un hôtel ou une base sur la carte.
+            </p>
+            <p class="fineprint">
+              Sans trace GPS, l'ordre et les heures restent une reconstruction&nbsp;: plausibles, pas certains.
+            </p>
+          </div>
+          <figure class="split-figure">
+            <img src="assets/img/app/parcours-lecture.webp" width="1040" height="464" loading="lazy"
+                 alt="Lecture en pause dans la vieille ville d'Annecy : un pictogramme de marcheur arrive à l'étape 6, dont la fiche indique le nom et la difficulté/terrain ; un trait bleu suit les rues depuis les étapes 1 à 5.">
+            <figcaption>Lecture en pause&nbsp;: itinéraire à pied, fiche de la cache, heure et kilomètres. Caches fictives.</figcaption>
+          </figure>
+        </article>
+
+        <ul class="points reveal">
+          <li><strong>Traces GPS</strong>&nbsp;: une trace GPX, même partielle, donne les vrais passages et le vrai chemin.</li>
+          <li><strong>Vos photos</strong> se rattachent aux étapes par leur heure et leur position, et s'affichent pendant la lecture&nbsp;: près de l'étape, en carte postale ou en polaroïd, en bande de vignettes ou en diaporama.</li>
+          <li><strong>Itinéraires réels</strong>, en option&nbsp;: à pied, à vélo ou en voiture, le trait suit les routes et les chemins d'OpenStreetMap, et peut prendre la couleur du mode de déplacement.</li>
+          <li><strong>Mise en scène</strong>&nbsp;: caméra qui suit le géocacheur, nuit et carton à chaque nouvelle journée, fiche des caches, heure et kilomètres à l'écran.</li>
+          <li><strong>Compléter depuis geocaching.com</strong>&nbsp;: le favori «&nbsp;Mes logs&nbsp;» relit les seules caches du parcours — coordonnées corrigées, points favoris, photos de vos logs.</li>
+          <li><strong>À garder</strong>&nbsp;: vidéo avec un chapitre par journée (liste prête pour YouTube), itinéraire en GPX pour un GPS, sauvegarde complète du parcours et de ses photos.</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- Mode Évolution -->
-    <section id="evolution" class="section">
+    <section id="evolution" class="section section-alt">
       <div class="wrap">
         <h2 class="reveal">Autre mode&nbsp;: l'évolution d'une zone</h2>
         <p class="section-lead reveal">
@@ -361,6 +415,7 @@
         <ul class="points reveal">
           <li>Chaque cache <strong>apparaît à sa date de placement</strong> et <strong>disparaît à son archivage</strong>&nbsp;; le compteur suit le nombre de caches actives.</li>
           <li>Les données viennent d'<strong>exports CSV</strong> de la zone (code GC, coordonnées, dates). Plusieurs fichiers se fusionnent dans une base, à compléter plus tard avec un export plus récent.</li>
+          <li><strong>Export GPX</strong> au format Pocket Query, de toute la base ou de la seule sélection filtrée.</li>
           <li>Ce mode a ses <strong>propres thèmes</strong>, pensés pour des milliers de points, un flash distinct pour les disparitions, et ses propres panneaux de statistiques et zones colorées.</li>
           <li>Les coordonnées corrigées ne sont jamais utilisées, pour ne pas révéler de finales de mystery dans une vidéo.</li>
         </ul>
@@ -368,7 +423,7 @@
     </section>
 
     <!-- Mes poses -->
-    <section id="poses" class="section section-alt">
+    <section id="poses" class="section">
       <div class="wrap">
         <h2 class="reveal">Pour les poseurs&nbsp;: la vie de vos caches</h2>
         <p class="section-lead reveal">
@@ -386,9 +441,9 @@
     </section>
 
     <!-- Statistiques -->
-    <section id="statistiques" class="section">
+    <section id="statistiques" class="section section-alt">
       <div class="wrap">
-        <h2 class="reveal">Une page de statistiques <span class="tag">Nouveau</span></h2>
+        <h2 class="reveal">Une page de statistiques</h2>
         <p class="section-lead reveal">
           Des tableaux de bord de graphiques, construits sur toutes vos données, sans carte.
         </p>
@@ -402,17 +457,18 @@
 
         <ul class="points reveal">
           <li><strong>Une galerie de questions</strong> («&nbsp;Suis-je en avance sur l'an dernier&nbsp;?&nbsp;», «&nbsp;Ma meilleure année&nbsp;»…) ou un éditeur pour composer les vôtres&nbsp;: barres, courbes, anneaux, radars, calendriers, cartes par zones.</li>
-          <li><strong>Toutes vos sources</strong>&nbsp;: trouvailles, DNF, caches posées, logs reçus sur vos caches, jeux du mode Évolution.</li>
-          <li><strong>Comparer des périodes</strong>&nbsp;: cette année contre la précédente, à date égale, avec une projection «&nbsp;à ce rythme&nbsp;».</li>
+          <li><strong>Toutes vos sources</strong>&nbsp;: trouvailles, DNF, caches posées, logs reçus sur vos caches, jeux du mode Évolution — avec, pour ces derniers, la survie des caches par année de pose, la pyramide du parc, la popularité ou l'activité des poseurs.</li>
+          <li><strong>Comparer des périodes</strong>&nbsp;: cette année contre la précédente, à date égale, avec une projection «&nbsp;à ce rythme&nbsp;»&nbsp;; ou chaque année côte à côte, et les caps franchis marqués sur les courbes.</li>
           <li><strong>Défis et records</strong>&nbsp;: matrice D/T, calendrier des 366 jours, grille Jasmer, plus longue série, meilleure journée, objectifs avec date estimée.</li>
           <li><strong>Retour à la carte</strong>&nbsp;: un clic sur une valeur ouvre la carte filtrée, et un graphique peut devenir un panneau de la vidéo.</li>
-          <li><strong>À montrer</strong>&nbsp;: export PNG ou SVG, image du tableau entier, impression, mode présentation plein écran, et vidéo du tableau en musique.</li>
+          <li><strong>À montrer</strong>&nbsp;: export PNG ou SVG, image du tableau entier, impression, mode présentation plein écran, et vidéo du tableau en musique, au format paysage ou portrait.</li>
+          <li><strong>Thèmes de couleurs</strong> propres à la page, fournis ou à composer, pour toute la page ou un seul tableau de bord.</li>
         </ul>
       </div>
     </section>
 
     <!-- Vidéo -->
-    <section id="video" class="section section-alt">
+    <section id="video" class="section">
       <div class="wrap">
         <h2 class="reveal">Des vidéos complètes</h2>
         <p class="section-lead reveal">Des animations enregistrées avec MyGCFlow.</p>
@@ -442,12 +498,12 @@
     </section>
 
     <!-- Alpha -->
-    <section id="alpha" class="section">
+    <section id="alpha" class="section section-alt">
       <div class="wrap narrow">
         <h2 class="reveal">Un projet en version alpha</h2>
         <p class="reveal">
-          MyGCFlow fonctionne, mais il est jeune&nbsp;: la version actuelle est la
-          <strong class="js-version">0.0.9</strong>. Attendez-vous à des bugs, à des réglages qui
+          MyGCFlow fonctionne et passe le cap de la 0.1, mais il reste jeune&nbsp;: la version actuelle
+          est la <strong class="js-version">0.1.0</strong>. Attendez-vous à des bugs, à des réglages qui
           changent d'une version à l'autre et à une interface encore en rodage.
         </p>
         <ul class="facts reveal">
@@ -467,7 +523,7 @@
     </section>
 
     <!-- Feuille de route -->
-    <section id="a-venir" class="section section-alt">
+    <section id="a-venir" class="section">
       <div class="wrap">
         <h2 class="reveal">Ce qu'il reste à faire</h2>
         <p class="section-lead reveal">Les prochains chantiers, sans date promise.</p>
@@ -500,7 +556,7 @@
         <img class="download-icon reveal" src="assets/img/mygcflow-symbole.svg" alt="" width="88" height="88">
         <h2 class="reveal">Télécharger MyGCFlow</h2>
         <p class="reveal" id="release-info">
-          Dernière version&nbsp;: <strong class="js-version">0.0.9</strong>, pour Windows et Linux.
+          Dernière version&nbsp;: <strong class="js-version">0.1.0</strong>, pour Windows et Linux.
         </p>
         <div class="actions center reveal">
           <a class="btn" id="dl-setup" href="https://github.com/TherionAcribus/MyGCFlow/releases/latest">Installeur <span class="btn-meta" id="dl-setup-meta">.exe</span></a>
@@ -537,7 +593,7 @@
       <p class="footer-legal">
         MyGCFlow n'est pas affilié à Groundspeak / Geocaching.com.
         Fonds de carte des captures&nbsp;: ©&nbsp;OpenStreetMap contributors, Stadia Maps, Stamen Design,
-        OpenMapTiles&nbsp;; frontières Natural Earth.
+        OpenMapTiles&nbsp;; frontières Natural Earth&nbsp;; itinéraires FOSSGIS.
         Police Montserrat sous <a href="assets/fonts/Montserrat-OFL.txt">licence SIL OFL</a>.
       </p>
     </div>

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MyGCFlow · your geocaches on an animated map</title>
-  <meta name="description" content="MyGCFlow replays your found geocaches, your Adventure Lab stages and your DNFs on a map, day after day, in the theme of your choice, records the animation as a video and sums it all up in charts. Free application for Windows and Linux, in alpha.">
+  <meta name="description" content="MyGCFlow replays your found geocaches, your Adventure Lab stages and your DNFs on a map, day after day &mdash; or a day out, a holiday, cache by cache &mdash; in the theme of your choice, records the animation as a video and sums it all up in charts. Free application for Windows and Linux, in alpha.">
   <meta name="theme-color" content="#082747">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="MyGCFlow">
-  <meta property="og:description" content="Your found geocaches and Adventure Lab stages, replayed on a map, recorded as a video and turned into charts.">
+  <meta property="og:description" content="Your found geocaches and Adventure Lab stages, replayed on a map day by day or cache by cache, recorded as a video and turned into charts.">
   <!-- og:image demande une URL absolue : l'ajouter quand le domaine du site sera connu,
        avec assets/img/mygcflow-social-1280x640.png -->
   <link rel="alternate" hreflang="fr" href="index.html">
@@ -37,6 +37,7 @@
         <a href="#principe">How it works</a>
         <a href="#themes">Themes</a>
         <a href="#reglages">Settings</a>
+        <a href="#parcours">Trips</a>
         <a href="#evolution">Evolution</a>
         <a href="#statistiques">Statistics</a>
         <a href="#video">Video</a>
@@ -54,12 +55,13 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-text">
-          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Alpha version · Windows and Linux</p>
+          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version 0.1 · Windows and Linux</p>
           <h1>Your geocaches, replayed on a&nbsp;map.</h1>
           <p class="lead">
             MyGCFlow reads your &ldquo;My&nbsp;Finds&rdquo; Pocket Query and brings your caches
             &mdash; and your Adventure Lab stages if you like &mdash; back day after day,
-            in the theme of your choice. You can then export the animation as a video, and
+            in the theme of your choice. A day out or a holiday can also be replayed cache by
+            cache, in the order you visited them. Then export the animation as a video, and
             review your finds in charts.
           </p>
           <div class="actions">
@@ -130,7 +132,8 @@
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>
           <span>
             Your data stays on your computer. The application runs locally and opens in your
-            browser; only the basemap tiles come from the Internet. Your logs are read by a
+            browser; only the basemap tiles come from the Internet. If you turn on real routes for a
+            trip, the positions of its stops are sent to the routing service you chose. Your logs are read by a
             bookmark in your own browser, then sent straight to the application. For Lab Caches, fetching
             the positions exchanges only Adventure identifiers with the public lab2gpx service
             &mdash; never an account identifier &mdash; and can be turned off in the options.
@@ -155,10 +158,10 @@
         </figure>
 
         <ul class="points reveal">
-          <li><strong>Four pages</strong>, from the header: My Geocaches, Evolution, My hides and Statistics.</li>
+          <li><strong>Five pages</strong>, from the header: My Geocaches, Evolution, My hides, Trips and Statistics.</li>
           <li><strong>Tabs that follow the workflow</strong>: Data, Style, Animation &amp; video, then Stats, Images and Zones to dress up the map.</li>
           <li><strong>Playback always within reach</strong>: preview, export, pause or stop from the top bar, and a timeline bar to jump to any day.</li>
-          <li><strong>Several screen layouts</strong> plus fullscreen, a light or dark interface, in French or English, with a built-in user guide.</li>
+          <li><strong>Several screen layouts</strong> plus fullscreen, a light or dark interface, in French, English or German, with a built-in user guide.</li>
         </ul>
       </div>
     </section>
@@ -214,7 +217,7 @@
           <article class="card reveal">
             <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></g></svg>
             <h3>Basemaps</h3>
-            <p>OpenStreetMap, light or dark Toner, watercolor, or a vector map where you choose the colors and the line thickness.</p>
+            <p>OpenStreetMap, light or dark Toner, watercolor, terrain, outdoors, the IGN map in France &mdash; with optional hillshading and contour lines &mdash;, or a vector map where you choose the colors and the line thickness.</p>
           </article>
           <article class="card reveal">
             <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="8" r="3"/><path d="M17 5l3.5 6h-7zM5 16h5v5H5z"/><circle cx="17" cy="18" r="2.5"/></g></svg>
@@ -315,7 +318,7 @@
 
         <article class="split reveal">
           <div class="split-text">
-            <h3>Your territories in color <span class="tag">New</span></h3>
+            <h3>Your territories in color</h3>
             <p>
               Countries, regions or counties fill with color as your finds come in, on the map and
               in the video. The color follows the number of finds or their density, the D/T
@@ -337,8 +340,58 @@
       </div>
     </section>
 
+    <!-- Parcours -->
+    <section id="parcours" class="section">
+      <div class="wrap">
+        <h2 class="reveal">A day out or a holiday, cache by cache <span class="tag">New</span></h2>
+        <p class="section-lead reveal">
+          The &ldquo;Trips&rdquo; page replays an outing or a stay in the order you went: the geocacher
+          travels from stop to stop, the clock moves on, and each cache appears on arrival.
+        </p>
+
+        <figure class="shot reveal">
+          <div class="shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <img src="assets/img/app/interface-parcours.webp" width="1440" height="900" loading="lazy"
+               alt="Screenshot of the MyGCFlow Trips page: on the left, a map of Lake Annecy with twenty numbered stops; on the right, the trip &ldquo;Trois jours au lac d'Annecy&rdquo; and the list of Saturday's stops, with their estimated time and the walk between them.">
+          <figcaption>A three-day stay and its twenty stops (French interface). Screenshot made with fictional caches.</figcaption>
+        </figure>
+
+        <article class="split reveal">
+          <div class="split-text">
+            <h3>Order and times, reconstructed</h3>
+            <p>
+              The &ldquo;My&nbsp;Finds&rdquo; file gives neither the real time nor the real order of your finds.
+              MyGCFlow infers them from the order in which you wrote your logs, the time of your Lab
+              stages and the geography, and marks estimated times with a &ldquo;&asymp;&rdquo;.
+            </p>
+            <p>
+              You fix what it cannot guess: move a stop, pin a time, leave a cache out, place a car
+              park, a hotel or a base on the map.
+            </p>
+            <p class="fineprint">
+              Without a GPS track, the order and the times remain a reconstruction: plausible, not certain.
+            </p>
+          </div>
+          <figure class="split-figure">
+            <img src="assets/img/app/parcours-lecture.webp" width="1040" height="464" loading="lazy"
+                 alt="Playback paused in Annecy's old town: a walker icon reaches stop 6, whose card shows its name and difficulty/terrain; a blue line follows the streets from stops 1 to 5.">
+            <figcaption>Playback paused: walking route, cache card, time and distance. Fictional caches.</figcaption>
+          </figure>
+        </article>
+
+        <ul class="points reveal">
+          <li><strong>GPS tracks</strong>: a GPX track, even a partial one, gives the real passing times and the real path.</li>
+          <li><strong>Your photos</strong> attach to the stops by their time and position, and show up during playback: next to the stop, as a postcard or a polaroid, in a thumbnail strip or as a slideshow.</li>
+          <li><strong>Real routes</strong>, optional: on foot, by bike or by car, the line follows OpenStreetMap roads and paths, and can take the color of the mode of travel.</li>
+          <li><strong>Staging</strong>: a camera that follows the geocacher, night and a title card for each new day, cache cards, time and distance on screen.</li>
+          <li><strong>Complete from geocaching.com</strong>: the &ldquo;My logs&rdquo; bookmark reads only the trip's caches &mdash; corrected coordinates, favorite points, the photos of your logs.</li>
+          <li><strong>To keep</strong>: a video with one chapter per day (list ready for YouTube), the route as GPX for a GPS device, a full backup of the trip and its photos.</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- Mode Évolution -->
-    <section id="evolution" class="section">
+    <section id="evolution" class="section section-alt">
       <div class="wrap">
         <h2 class="reveal">Another mode: the evolution of an area</h2>
         <p class="section-lead reveal">
@@ -361,6 +414,7 @@
         <ul class="points reveal">
           <li>Each cache <strong>appears on its placement date</strong> and <strong>disappears when archived</strong>; the counter tracks the number of active caches.</li>
           <li>The data comes from <strong>CSV exports</strong> of the area (GC code, coordinates, dates). Several files merge into a database, to be topped up later with a fresher export.</li>
+          <li><strong>GPX export</strong> in Pocket Query format, of the whole database or only the filtered selection.</li>
           <li>This mode has its <strong>own themes</strong>, designed for thousands of points, a separate flash for disappearances, and its own statistics panels and colored areas.</li>
           <li>Corrected coordinates are never used, so as not to reveal mystery finals in a video.</li>
         </ul>
@@ -368,7 +422,7 @@
     </section>
 
     <!-- Mes poses -->
-    <section id="poses" class="section section-alt">
+    <section id="poses" class="section">
       <div class="wrap">
         <h2 class="reveal">For cache owners: the life of your caches</h2>
         <p class="section-lead reveal">
@@ -386,9 +440,9 @@
     </section>
 
     <!-- Statistiques -->
-    <section id="statistiques" class="section">
+    <section id="statistiques" class="section section-alt">
       <div class="wrap">
-        <h2 class="reveal">A statistics page <span class="tag">New</span></h2>
+        <h2 class="reveal">A statistics page</h2>
         <p class="section-lead reveal">
           Dashboards of charts, built on all your data, without a map.
         </p>
@@ -402,17 +456,18 @@
 
         <ul class="points reveal">
           <li><strong>A gallery of questions</strong> (&ldquo;Am I ahead of last year?&rdquo;, &ldquo;My best year&rdquo;&hellip;) or an editor to build your own: bars, curves, donuts, radars, calendars, area maps.</li>
-          <li><strong>All your sources</strong>: finds, DNFs, owned caches, logs received on your caches, Evolution datasets.</li>
-          <li><strong>Compare periods</strong>: this year against the previous one, to date, with an &ldquo;at this pace&rdquo; projection.</li>
+          <li><strong>All your sources</strong>: finds, DNFs, owned caches, logs received on your caches, Evolution datasets &mdash; with, for the latter, cache survival by year placed, the age pyramid of the caches, popularity or owner activity.</li>
+          <li><strong>Compare periods</strong>: this year against the previous one, to date, with an &ldquo;at this pace&rdquo; projection; or every year side by side, with milestones marked on the curves.</li>
           <li><strong>Challenges and records</strong>: D/T matrix, 366-day calendar, Jasmer grid, longest streak, best day, goals with an estimated date.</li>
           <li><strong>Back to the map</strong>: clicking a value opens the filtered map, and a chart can become a video panel.</li>
-          <li><strong>To show off</strong>: PNG or SVG export, an image of the whole dashboard, printing, fullscreen presentation mode, and a video of the dashboard set to music.</li>
+          <li><strong>To show off</strong>: PNG or SVG export, an image of the whole dashboard, printing, fullscreen presentation mode, and a video of the dashboard set to music, in landscape or portrait format.</li>
+          <li><strong>Color themes</strong> for the page, built in or your own, for the whole page or a single dashboard.</li>
         </ul>
       </div>
     </section>
 
     <!-- Vidéo -->
-    <section id="video" class="section section-alt">
+    <section id="video" class="section">
       <div class="wrap">
         <h2 class="reveal">Full videos</h2>
         <p class="section-lead reveal">Animations recorded with MyGCFlow.</p>
@@ -442,12 +497,12 @@
     </section>
 
     <!-- Alpha -->
-    <section id="alpha" class="section">
+    <section id="alpha" class="section section-alt">
       <div class="wrap narrow">
         <h2 class="reveal">A project in alpha</h2>
         <p class="reveal">
-          MyGCFlow works, but it is young: the current version is
-          <strong class="js-version">0.0.9</strong>. Expect bugs, settings that
+          MyGCFlow works and has reached 0.1, but it is still young: the current version is
+          <strong class="js-version">0.1.0</strong>. Expect bugs, settings that
           change from one version to the next, and an interface still being polished.
         </p>
         <ul class="facts reveal">
@@ -467,7 +522,7 @@
     </section>
 
     <!-- Feuille de route -->
-    <section id="a-venir" class="section section-alt">
+    <section id="a-venir" class="section">
       <div class="wrap">
         <h2 class="reveal">What's left to do</h2>
         <p class="section-lead reveal">The next work areas, with no promised dates.</p>
@@ -500,7 +555,7 @@
         <img class="download-icon reveal" src="assets/img/mygcflow-symbole.svg" alt="" width="88" height="88">
         <h2 class="reveal">Download MyGCFlow</h2>
         <p class="reveal" id="release-info">
-          Latest release: <strong class="js-version">0.0.9</strong>, for Windows and Linux.
+          Latest release: <strong class="js-version">0.1.0</strong>, for Windows and Linux.
         </p>
         <div class="actions center reveal">
           <a class="btn" id="dl-setup" href="https://github.com/TherionAcribus/MyGCFlow/releases/latest">Installer <span class="btn-meta" id="dl-setup-meta">.exe</span></a>
@@ -537,7 +592,7 @@
       <p class="footer-legal">
         MyGCFlow is not affiliated with Groundspeak / Geocaching.com.
         Basemaps in the screenshots: ©&nbsp;OpenStreetMap contributors, Stadia Maps, Stamen Design,
-        OpenMapTiles; borders Natural Earth.
+        OpenMapTiles; borders Natural Earth; routes FOSSGIS.
         Montserrat font under the <a href="assets/fonts/Montserrat-OFL.txt">SIL OFL license</a>.
       </p>
     </div>

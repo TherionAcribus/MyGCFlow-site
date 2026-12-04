@@ -24,7 +24,7 @@ assets/js/main.js     vidéo d'accroche, galerie des thèmes, vidéo YouTube,
 assets/fonts/         Montserrat 600–800, réduite aux caractères latins (22 Ko)
 assets/img/           logos et favicons copiés depuis le kit
 assets/img/app/       captures de l'application (thèmes, interface, trajet, mode Évolution,
-                      panneaux Stats, zones, page Statistiques)
+                      panneaux Stats, zones, page Statistiques, page Parcours)
 assets/video/         vidéo d'accroche, exportée par l'application (WebM et MP4)
 outils/captures/      scripts qui ont produit les captures (voir plus bas)
 MyGCFlow-identite/    kit d'identité complet (source, non utilisé directement par la page)
@@ -44,7 +44,8 @@ MyGCFlow-identite/    kit d'identité complet (source, non utilisé directement 
 
 Toutes les images de `assets/img/app/` et la vidéo d'accroche sont de vraies sorties de
 l'application, faites avec des **données fictives** (aucune trouvaille réelle) :
-1 736 caches inventées pour le mode principal, 5 953 pour le mode Évolution.
+1 736 caches inventées pour le mode principal, 5 953 pour le mode Évolution, et un séjour
+de 20 caches inventées autour du lac d'Annecy pour la page Parcours.
 
 Les scripts de `outils/captures/` gardent la trace de la méthode. Ils ont tourné depuis un
 dossier temporaire et gardent des chemins de cette machine (import de Playwright depuis
@@ -60,6 +61,10 @@ dossier temporaire et gardent des chemins de cette machine (import de Playwright
    `zones`, `panels` pour les panneaux Stats, `statspage` ; réglages des zones par variables
    d'environnement, les images du site ont été faites avec
    `THEME=Épure PRESET=conquest SOLO=1 OPACITY=85`).
+   Pour la 0.1, page Parcours : `node make_parcours_gpx.mjs demo-parcours.gpx`, puis dans un
+   runtime neuf `shot5.mjs` (`import` crée le parcours, `ui`, `play`) ; les images du site ont
+   été faites avec `ROUTING=1 FICHE=current PLAY_MS=14000` (itinéraires FOSSGIS activés, fiche
+   de l'étape en cours, pause dans la vieille ville le premier jour).
 4. Convertir en WebP (1040 px de large) et réencoder la vidéo avec ffmpeg.
 
 ## Déploiement (o2switch)
