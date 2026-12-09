@@ -61,10 +61,13 @@ dossier temporaire et gardent des chemins de cette machine (import de Playwright
    `zones`, `panels` pour les panneaux Stats, `statspage` ; réglages des zones par variables
    d'environnement, les images du site ont été faites avec
    `THEME=Épure PRESET=conquest SOLO=1 OPACITY=85`).
-   Pour la 0.1, page Parcours : `node make_parcours_gpx.mjs demo-parcours.gpx`, puis dans un
+   Pour la 0.0.10, page Parcours : `node make_parcours_gpx.mjs demo-parcours.gpx`, puis dans un
    runtime neuf `shot5.mjs` (`import` crée le parcours, `ui`, `play`) ; les images du site ont
    été faites avec `ROUTING=1 FICHE=current PLAY_MS=14000` (itinéraires FOSSGIS activés, fiche
    de l'étape en cours, pause dans la vieille ville le premier jour).
+   Les 13 thèmes fournis par la 0.0.10 (dont Road Trip, Found it!, Ammo Box, GPSr et Coups
+   de cœur) ont été recapturés le 2026-12-09 avec `shot1.mjs` puis `shot2.mjs`, et l'interface
+   avec `shot4.mjs ui`. La capture des zones date de la 0.0.9 (thème Épure, retiré depuis).
 4. Convertir en WebP (1040 px de large) et réencoder la vidéo avec ffmpeg.
 
 ## Déploiement (o2switch)

@@ -1,4 +1,4 @@
-// Captures 0.1 : page Parcours, sur le séjour fictif de make_parcours_gpx.mjs.
+// Captures 0.0.10 : page Parcours, sur le séjour fictif de make_parcours_gpx.mjs.
 // Étapes : import, ui (onglet Données et liste des étapes), play (lecture en pause).
 // Réglages par variables d'environnement : THEME, BASEMAP (id de fond de
 // carte), PLAY_MS (durée de lecture avant la pause), TAG (suffixe des fichiers).

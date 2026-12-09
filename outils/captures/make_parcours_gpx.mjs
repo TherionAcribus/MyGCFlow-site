@@ -1,5 +1,5 @@
 // Génère un « My Finds » fictif de trois journées autour du lac d'Annecy, pour
-// la capture de la page Parcours (0.1). Caches, noms, codes et logs inventés.
+// la capture de la page Parcours (0.0.10). Caches, noms, codes et logs inventés.
 // Les logs portent un id (ordre de saisie) et un trouveur fictif, comme un
 // vrai My Finds : la reconstruction de l'ordre de passage s'en sert.
 import { writeFileSync } from 'node:fs';
