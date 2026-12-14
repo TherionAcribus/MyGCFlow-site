@@ -568,6 +568,22 @@
           <a class="btn btn-ghost" id="dl-portable" href="https://github.com/TherionAcribus/MyGCFlow/releases/latest">Portable version <span class="btn-meta" id="dl-portable-meta">.zip</span></a>
           <a class="btn btn-ghost" id="dl-linux" href="https://github.com/TherionAcribus/MyGCFlow/releases/latest">Linux version <span class="btn-meta" id="dl-linux-meta">.tar.gz</span></a>
         </div>
+        <details class="download-hashes" id="download-hashes" hidden>
+          <summary>SHA-256 checksums</summary>
+          <p class="hash-intro">
+            To check a file after downloading it, compare the checksum computed by
+            your system with the one listed here.
+          </p>
+          <div class="hash-list">
+            <div class="hash-row" id="hash-row-setup" hidden><span>Windows installer</span><code id="hash-setup"></code></div>
+            <div class="hash-row" id="hash-row-portable" hidden><span>Portable Windows</span><code id="hash-portable"></code></div>
+            <div class="hash-row" id="hash-row-linux" hidden><span>Linux</span><code id="hash-linux"></code></div>
+          </div>
+          <p class="hash-help">
+            On Windows: <code>Get-FileHash .\file</code> in PowerShell.
+            On Linux: <code>sha256sum file</code>.
+          </p>
+        </details>
         <p class="fineprint reveal">
           On Windows, nothing else to install: Python and ffmpeg are included.
           On Linux, only Python is required; ffmpeg and the other tools are optional.

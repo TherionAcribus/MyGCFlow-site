@@ -36,6 +36,8 @@ MyGCFlow-identite/    kit d'identité complet (source, non utilisé directement 
   dupliquer le bloc `<figure class="video">`. Rien n'est chargé depuis YouTube avant le clic.
 - **Version et liens de téléchargement** : mis à jour automatiquement depuis l'API GitHub
   (`releases/latest`). Les valeurs écrites dans le HTML ne servent que si l'API ne répond pas.
+  Les empreintes SHA-256 viennent du champ `digest` des assets GitHub ; l'encart reste masqué
+  si l'API ne les fournit pas.
 - **Feuille de route** : section `#a-venir` de `index.html`.
 - **Thèmes** : un `<li>` par thème dans `.gallery-thumbs` (lien vers l'image, `data-name`,
   `data-caption`).

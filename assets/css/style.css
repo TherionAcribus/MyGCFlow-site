@@ -417,6 +417,45 @@ code {
 }
 .download .btn-ghost { color: #fff; }
 .download .fineprint { color: rgb(255 255 255 / 66%); margin-top: 1.2em; }
+.download-hashes {
+  max-width: 680px;
+  margin: 1.3em auto 0;
+  text-align: left;
+  color: rgb(255 255 255 / 82%);
+}
+.download-hashes summary {
+  cursor: pointer;
+  width: fit-content;
+  margin: 0 auto;
+  color: #fff;
+  font-weight: 600;
+}
+.download-hashes summary:hover { color: #7fd6ff; }
+.hash-intro, .hash-help {
+  margin: 1em 0 0;
+  font-size: 0.9rem;
+  color: rgb(255 255 255 / 68%);
+}
+.hash-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+.hash-row {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+}
+.hash-row span { font-size: 0.9rem; font-weight: 600; }
+.hash-row code {
+  font-size: 0.78rem;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+@media (max-width: 520px) {
+  .hash-row { grid-template-columns: 1fr; gap: 2px; }
+}
 .download a:not(.btn) { color: #7fd6ff; }
 .download-icon { margin: 0 auto 18px; }
 

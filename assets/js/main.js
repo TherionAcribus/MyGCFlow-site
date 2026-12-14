@@ -137,15 +137,30 @@
 
       const size = (bytes) =>
         `${(bytes / 1048576).toLocaleString(locale, { maximumFractionDigits: 0 })} ${STR.sizeUnit}`;
-      const bind = (linkId, metaId, pattern, ext) => {
+      const sha256 = (asset) => {
+        const match = String(asset.digest || "").match(/^sha256:([0-9a-f]{64})$/i);
+        return match ? match[1].toLowerCase() : "";
+      };
+      const bind = (linkId, metaId, hashId, pattern, ext) => {
         const asset = (release.assets || []).find((a) => pattern.test(a.name));
-        if (!asset) return;
+        if (!asset) return false;
         document.getElementById(linkId).href = asset.browser_download_url;
         document.getElementById(metaId).textContent = `${ext} · ${size(asset.size)}`;
+
+        const hashElement = document.getElementById(hashId);
+        const digest = sha256(asset);
+        if (!hashElement || !digest) return false;
+        hashElement.textContent = digest;
+        const row = hashElement.closest(".hash-row");
+        if (row) row.hidden = false;
+        return true;
       };
-      bind("dl-setup", "dl-setup-meta", /setup.*\.exe$/i, ".exe");
-      bind("dl-portable", "dl-portable-meta", /portable.*\.zip$/i, ".zip");
-      bind("dl-linux", "dl-linux-meta", /linux.*\.tar\.gz$/i, ".tar.gz");
+      const hashesFound = [
+        bind("dl-setup", "dl-setup-meta", "hash-setup", /setup.*\.exe$/i, ".exe"),
+        bind("dl-portable", "dl-portable-meta", "hash-portable", /portable.*\.zip$/i, ".zip"),
+        bind("dl-linux", "dl-linux-meta", "hash-linux", /linux.*\.tar\.gz$/i, ".tar.gz"),
+      ].some(Boolean);
+      document.getElementById("download-hashes").hidden = !hashesFound;
     } catch {
       // Hors ligne, quota de l'API dépassé… les liens par défaut suffisent.
     } finally {
