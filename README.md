@@ -102,6 +102,13 @@ c'est lui qui fait le SSH. Si PowerShell refuse d'exécuter le script :
 Le `.htaccess` du dépôt renvoie 404 sur `/.git*`, `/.claude`, `/outils/` et
 `/MyGCFlow-identite/` : le clone dans le dossier servi n'est pas exposé.
 
-## À compléter à la mise en ligne
+## Adresse publique
 
-- `og:image` (URL absolue vers `assets/img/mygcflow-social-1280x640.png`) une fois le domaine connu.
+Le site est publié à <https://www.detourgeocaching.com/app/GCMap/>. Cette adresse
+est aussi celle des métadonnées canoniques et de partage. L'ancienne adresse
+technique o2switch (`blfa1842.odns.fr`) ne doit plus être utilisée : son HTTPS
+n'est pas valide.
+
+Le chemin conserve l'ancien nom `GCMap`. Si le dossier public est un jour renommé,
+prévoir une redirection depuis `/app/GCMap/` et mettre à jour les métadonnées du
+site ainsi que `SITE_BASE_URL` dans `../GCMap/static/js/options.js`.
