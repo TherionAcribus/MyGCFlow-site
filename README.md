@@ -39,6 +39,13 @@ MyGCFlow-identite/    kit d'identité complet (source, non utilisé directement 
   Les empreintes SHA-256 viennent du champ `digest` des assets GitHub ; l'encart reste masqué
   si l'API ne les fournit pas.
 - **Feuille de route** : section `#a-venir` de `index.html`.
+- **Version en préparation** : section `#version-0-0-11` de `index.html` et
+  `en.html`, avec un lien depuis l'accroche. Elle présente la 0.0.11 comme
+  non publiée ; les téléchargements et `.js-version` restent ceux de la
+  dernière Release stable. À sa sortie, intégrer les nouveautés dans leurs
+  rubriques (Parcours, filtres, statistiques), retirer cet aperçu et mettre
+  à jour les valeurs de repli. Source éditoriale :
+  `../GCMap/docs/release_notes/0.0.11.md` (brouillon).
 - **Thèmes** : un `<li>` par thème dans `.gallery-thumbs` (lien vers l'image, `data-name`,
   `data-caption`).
 

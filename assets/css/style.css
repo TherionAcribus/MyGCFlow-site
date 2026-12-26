@@ -174,6 +174,7 @@ code {
 
 .lead { font-size: 1.15rem; color: rgb(255 255 255 / 84%); max-width: 34em; }
 .hero .fineprint { color: rgb(255 255 255 / 62%); }
+.hero .fineprint a { color: var(--turquoise); }
 .hero .btn-ghost { color: #fff; }
 
 .badge {

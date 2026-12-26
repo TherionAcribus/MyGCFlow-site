@@ -58,7 +58,7 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-text">
-          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version 0.0.10 · Windows et Linux</p>
+          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version <span class="js-version">0.0.10</span> · Windows et Linux</p>
           <h1>Vos géocaches, rejouées sur une&nbsp;carte.</h1>
           <p class="lead">
             MyGCFlow lit votre Pocket Query «&nbsp;My&nbsp;Finds&nbsp;» et fait réapparaître vos caches
@@ -72,6 +72,7 @@
             <a class="btn btn-ghost" href="https://github.com/TherionAcribus/MyGCFlow">Code source sur GitHub</a>
           </div>
           <p class="fineprint">Gratuit. Un petit projet personnel, encore en rodage.</p>
+          <p class="fineprint"><a href="#version-0-0-11">La 0.0.11 se prépare&nbsp;: découvrez les nouveautés en cours.</a></p>
         </div>
 
         <!-- Vidéo exportée par l'application elle-même (capture rapide, thème
@@ -93,6 +94,41 @@
           </div>
           <figcaption>Vidéo exportée avec MyGCFlow (thème «&nbsp;Cinématique&nbsp;»), à partir de caches fictives.</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- Version en préparation : ces nouveautés ne sont pas encore publiées. -->
+    <section id="version-0-0-11" class="section section-alt" aria-labelledby="version-0-0-11-title">
+      <div class="wrap">
+        <h2 id="version-0-0-11-title" class="reveal">La 0.0.11 se prépare</h2>
+        <p class="section-lead reveal">
+          Du relief pour vos voyages, des filtres plus lisibles et de nouvelles façons de regarder
+          vos caches. Ces ajouts sont en préparation&nbsp;; la version disponible au téléchargement
+          reste la <span class="js-version">0.0.10</span>.
+        </p>
+
+        <div class="roadmap">
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l6-12 4 7 3-5 5 10zM7 12l2 2 2-2M14 13l2 2 2-2"/></g></svg>
+            <h3>Vos parcours en 3D</h3>
+            <p>Une bascule 2D / 3D sur la page Parcours, des fonds aériens ou topographiques et une caméra qui suit le relief. Cinq styles de survol, de Randonnée à Grands voyages, pour partir d'un réglage tout fait puis l'ajuster en pause. Photos, fiches et musique accompagnent la vidéo, exportée image par image.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M7 12h10M10 19h4"/><circle cx="8" cy="5" r="2"/><circle cx="15" cy="12" r="2"/></g></svg>
+            <h3>Des filtres à composer</h3>
+            <p>Cochez les valeurs à garder, retrouvez un code ou un nom et retirez un filtre depuis sa pastille sur la carte. Les compteurs tiennent compte des autres critères, les dates proposent des raccourcis. Évolution et Mes poses gardent chacune leur sélection et leurs préréglages nommés.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18h17M8 16v-5M13 16V7M18 16v-8"/></g></svg>
+            <h3>Mieux connaître vos caches</h3>
+            <p>Premiers trouveurs, délais de FTF, caches endormies, fidélité des visiteurs et fréquentation mois par mois&nbsp;: les statistiques des poseurs s'enrichissent. Une fiche réunit les chiffres d'une cache ou d'une série. Les zones Évolution gagnent aussi des classements et une grille Jasmer par mois de publication.</p>
+          </article>
+        </div>
+
+        <p class="note reveal">
+          <span>Le contenu est encore en cours de finalisation, sans date de sortie annoncée.
+          <a href="#telecharger">Télécharger la version disponible</a>.</span>
+        </p>
       </div>
     </section>
 
@@ -135,7 +171,8 @@
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>
           <span>
             Vos données restent sur votre ordinateur. L'application tourne en local et s'ouvre dans votre
-            navigateur&nbsp;; seules les tuiles du fond de carte viennent d'Internet. Si vous activez les
+            navigateur. Les cartes et le relief utilisent Internet pour les tuiles qui ne sont pas déjà
+            en cache. Si vous activez les
             itinéraires réels d'un parcours, les positions de ses étapes sont envoyées au service de calcul
             d'itinéraire choisi. Vos logs sont relus
             par un favori dans votre propre navigateur, puis envoyés directement à l'application. Pour les Lab Caches,

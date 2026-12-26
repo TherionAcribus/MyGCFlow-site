@@ -58,7 +58,7 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-text">
-          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version 0.0.10 · Windows and Linux</p>
+          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version <span class="js-version">0.0.10</span> · Windows and Linux</p>
           <h1>Your geocaches, replayed on a&nbsp;map.</h1>
           <p class="lead">
             MyGCFlow reads your &ldquo;My&nbsp;Finds&rdquo; Pocket Query and brings your caches
@@ -72,6 +72,7 @@
             <a class="btn btn-ghost" href="https://github.com/TherionAcribus/MyGCFlow">Source code on GitHub</a>
           </div>
           <p class="fineprint">Free. A small personal project, still in early days.</p>
+          <p class="fineprint"><a href="#version-0-0-11">Getting 0.0.11 ready: see what's in development.</a></p>
         </div>
 
         <!-- Vidéo exportée par l'application elle-même (capture rapide, thème
@@ -93,6 +94,41 @@
           </div>
           <figcaption>Video exported with MyGCFlow (&ldquo;Cinématique&rdquo; theme), using fictional caches.</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- Version en préparation : ces nouveautés ne sont pas encore publiées. -->
+    <section id="version-0-0-11" class="section section-alt" aria-labelledby="version-0-0-11-title">
+      <div class="wrap">
+        <h2 id="version-0-0-11-title" class="reveal">Getting 0.0.11 ready</h2>
+        <p class="section-lead reveal">
+          Terrain for your travels, clearer filters and new ways to look at your caches.
+          These additions are in development; the version available to download is still
+          <span class="js-version">0.0.10</span>.
+        </p>
+
+        <div class="roadmap">
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l6-12 4 7 3-5 5 10zM7 12l2 2 2-2M14 13l2 2 2-2"/></g></svg>
+            <h3>Your trips in 3D</h3>
+            <p>A 2D / 3D switch on the Trips page, aerial or topographic maps and a camera that follows the terrain. Five flyover styles, from Outdoors to Long journeys, give you a starting point to adjust while paused. Photos, cache cards and music accompany the video, exported frame by frame.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M7 12h10M10 19h4"/><circle cx="8" cy="5" r="2"/><circle cx="15" cy="12" r="2"/></g></svg>
+            <h3>Filters you can combine</h3>
+            <p>Tick the values to keep, search for a code or name and remove a filter from its chip on the map. Counts take the other criteria into account, and date ranges offer shortcuts. Evolution and My hides each remember their selection and named presets.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18h17M8 16v-5M13 16V7M18 16v-8"/></g></svg>
+            <h3>Get to know your caches</h3>
+            <p>First finders, FTF delays, dormant caches, visitor loyalty and activity month by month: more statistics for cache owners. A dedicated dashboard brings together the figures for a cache or a series. Evolution areas also gain rankings and a Jasmer grid by publication month.</p>
+          </article>
+        </div>
+
+        <p class="note reveal">
+          <span>The content is still being finalized, with no release date announced.
+          <a href="#telecharger">Download the available version</a>.</span>
+        </p>
       </div>
     </section>
 
@@ -135,7 +171,8 @@
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>
           <span>
             Your data stays on your computer. The application runs locally and opens in your
-            browser; only the basemap tiles come from the Internet. If you turn on real routes for a
+            browser. Maps and terrain use the Internet for tiles that are not already cached.
+            If you turn on real routes for a
             trip, the positions of its stops are sent to the routing service you chose. Your logs are read by a
             bookmark in your own browser, then sent straight to the application. For Lab Caches, fetching
             the positions exchanges only Adventure identifiers with the public lab2gpx service
