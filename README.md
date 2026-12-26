@@ -38,14 +38,16 @@ MyGCFlow-identite/    kit d'identité complet (source, non utilisé directement 
   (`releases/latest`). Les valeurs écrites dans le HTML ne servent que si l'API ne répond pas.
   Les empreintes SHA-256 viennent du champ `digest` des assets GitHub ; l'encart reste masqué
   si l'API ne les fournit pas.
+  Une réponse d'une version antérieure à celle écrite dans la page est ignorée,
+  y compris ses liens et sa date, pour ne pas faire régresser une page préparée
+  pour une sortie ou servie avant le rafraîchissement du cache GitHub.
 - **Feuille de route** : section `#a-venir` de `index.html`.
-- **Version en préparation** : section `#version-0-0-11` de `index.html` et
-  `en.html`, avec un lien depuis l'accroche. Elle présente la 0.0.11 comme
-  non publiée ; les téléchargements et `.js-version` restent ceux de la
-  dernière Release stable. À sa sortie, intégrer les nouveautés dans leurs
-  rubriques (Parcours, filtres, statistiques), retirer cet aperçu et mettre
-  à jour les valeurs de repli. Source éditoriale :
-  `../GCMap/docs/release_notes/0.0.11.md` (brouillon).
+- **Préparation de la 0.0.11** : les pages FR/EN sont rédigées comme pour sa
+  sortie, avec les nouveautés intégrées à Parcours, aux filtres et aux
+  statistiques, et des valeurs de repli à `0.0.11`. **Conserver ces changements
+  locaux, sans push ni déploiement, jusqu'à la publication réelle de la
+  version.** Source éditoriale : `../GCMap/docs/release_notes/0.0.11.md`.
+  Le survol 3D est accessible depuis l'accroche par l'ancre `#survol-3d`.
 - **Thèmes** : un `<li>` par thème dans `.gallery-thumbs` (lien vers l'image, `data-name`,
   `data-caption`).
 

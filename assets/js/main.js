@@ -122,6 +122,17 @@
       const version = String(release.tag_name || "").replace(/^v/i, "");
       if (!version) return;
 
+      // Une page préparée pour la sortie, ou une réponse GitHub encore en
+      // cache, ne doit pas revenir à une version plus ancienne ni lier ses assets.
+      const pageVersion = document.querySelector(".js-version")?.textContent.trim() || "";
+      const parts = (value) => /^\d+\.\d+\.\d+$/.test(value) ? value.split(".").map(Number) : null;
+      const publishedParts = parts(version);
+      const pageParts = parts(pageVersion);
+      if (publishedParts && pageParts) {
+        const different = publishedParts.findIndex((part, index) => part !== pageParts[index]);
+        if (different !== -1 && publishedParts[different] < pageParts[different]) return;
+      }
+
       document.querySelectorAll(".js-version").forEach((el) => { el.textContent = version; });
 
       const info = document.getElementById("release-info");

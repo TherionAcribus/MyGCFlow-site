@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MyGCFlow · vos géocaches en carte animée</title>
-  <meta name="description" content="MyGCFlow rejoue vos géocaches trouvées, vos étapes Adventure Lab et vos DNF sur une carte, jour après jour — ou une journée, des vacances, cache par cache —, dans le thème de votre choix, enregistre l'animation en vidéo et fait le bilan en graphiques. Application gratuite pour Windows et Linux, en version alpha.">
+  <meta name="description" content="MyGCFlow rejoue vos géocaches, vos étapes Adventure Lab et vos DNF sur une carte animée. Revivez vos voyages cache par cache, en 2D ou en survol 3D, exportez vos vidéos et explorez les statistiques de vos trouvailles et de vos caches posées. Application gratuite pour Windows et Linux, en version alpha.">
   <meta name="theme-color" content="#082747">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="MyGCFlow">
-  <meta property="og:description" content="Vos géocaches trouvées et vos étapes Adventure Lab, rejouées sur une carte jour après jour ou cache par cache, enregistrées en vidéo et mises en graphiques.">
+  <meta property="og:description" content="Vos géocaches sur une carte animée, vos voyages en survol 3D, vos vidéos et les statistiques de vos trouvailles et de vos caches posées.">
   <link rel="canonical" href="https://www.detourgeocaching.com/app/GCMap/">
   <meta property="og:url" content="https://www.detourgeocaching.com/app/GCMap/">
   <meta property="og:image" content="https://www.detourgeocaching.com/app/GCMap/assets/img/mygcflow-social-1280x640.png">
@@ -58,7 +58,7 @@
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-text">
-          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version <span class="js-version">0.0.10</span> · Windows et Linux</p>
+          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version <span class="js-version">0.0.11</span> · Windows et Linux</p>
           <h1>Vos géocaches, rejouées sur une&nbsp;carte.</h1>
           <p class="lead">
             MyGCFlow lit votre Pocket Query «&nbsp;My&nbsp;Finds&nbsp;» et fait réapparaître vos caches
@@ -72,7 +72,7 @@
             <a class="btn btn-ghost" href="https://github.com/TherionAcribus/MyGCFlow">Code source sur GitHub</a>
           </div>
           <p class="fineprint">Gratuit. Un petit projet personnel, encore en rodage.</p>
-          <p class="fineprint"><a href="#version-0-0-11">La 0.0.11 se prépare&nbsp;: découvrez les nouveautés en cours.</a></p>
+          <p class="fineprint"><a href="#survol-3d">Nouveau&nbsp;: survolez vos parcours en 3D.</a></p>
         </div>
 
         <!-- Vidéo exportée par l'application elle-même (capture rapide, thème
@@ -94,41 +94,6 @@
           </div>
           <figcaption>Vidéo exportée avec MyGCFlow (thème «&nbsp;Cinématique&nbsp;»), à partir de caches fictives.</figcaption>
         </figure>
-      </div>
-    </section>
-
-    <!-- Version en préparation : ces nouveautés ne sont pas encore publiées. -->
-    <section id="version-0-0-11" class="section section-alt" aria-labelledby="version-0-0-11-title">
-      <div class="wrap">
-        <h2 id="version-0-0-11-title" class="reveal">La 0.0.11 se prépare</h2>
-        <p class="section-lead reveal">
-          Du relief pour vos voyages, des filtres plus lisibles et de nouvelles façons de regarder
-          vos caches. Ces ajouts sont en préparation&nbsp;; la version disponible au téléchargement
-          reste la <span class="js-version">0.0.10</span>.
-        </p>
-
-        <div class="roadmap">
-          <article class="card reveal">
-            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l6-12 4 7 3-5 5 10zM7 12l2 2 2-2M14 13l2 2 2-2"/></g></svg>
-            <h3>Vos parcours en 3D</h3>
-            <p>Une bascule 2D / 3D sur la page Parcours, des fonds aériens ou topographiques et une caméra qui suit le relief. Cinq styles de survol, de Randonnée à Grands voyages, pour partir d'un réglage tout fait puis l'ajuster en pause. Photos, fiches et musique accompagnent la vidéo, exportée image par image.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M7 12h10M10 19h4"/><circle cx="8" cy="5" r="2"/><circle cx="15" cy="12" r="2"/></g></svg>
-            <h3>Des filtres à composer</h3>
-            <p>Cochez les valeurs à garder, retrouvez un code ou un nom et retirez un filtre depuis sa pastille sur la carte. Les compteurs tiennent compte des autres critères, les dates proposent des raccourcis. Évolution et Mes poses gardent chacune leur sélection et leurs préréglages nommés.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v18h17M8 16v-5M13 16V7M18 16v-8"/></g></svg>
-            <h3>Mieux connaître vos caches</h3>
-            <p>Premiers trouveurs, délais de FTF, caches endormies, fidélité des visiteurs et fréquentation mois par mois&nbsp;: les statistiques des poseurs s'enrichissent. Une fiche réunit les chiffres d'une cache ou d'une série. Les zones Évolution gagnent aussi des classements et une grille Jasmer par mois de publication.</p>
-          </article>
-        </div>
-
-        <p class="note reveal">
-          <span>Le contenu est encore en cours de finalisation, sans date de sortie annoncée.
-          <a href="#telecharger">Télécharger la version disponible</a>.</span>
-        </p>
       </div>
     </section>
 
@@ -254,6 +219,7 @@
       <div class="wrap">
         <h2 class="reveal">Ce que vous pouvez régler</h2>
         <p class="section-lead reveal">Tout se règle dans l'interface, sans rien écrire.</p>
+        <p class="reveal">Les pastilles sur la carte résument les filtres actifs et permettent de les retirer. Les compteurs croisent les autres critères, les dates proposent des raccourcis et les bornes laissées au défaut suivent vos données. Évolution et Mes poses gardent chacune leur sélection et leurs préréglages.</p>
 
         <div class="features">
           <article class="card reveal">
@@ -294,7 +260,7 @@
           <article class="card reveal">
             <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M14 17h6M17 14v6"/></g></svg>
             <h3>Filtres</h3>
-            <p>Ne gardez qu'une partie de vos caches&nbsp;: un type, une taille, une difficulté, un terrain, une période, un pays ou une région. Vos combinaisons s'enregistrent en préréglages.</p>
+            <p>Cochez les valeurs à garder&nbsp;: type, taille, difficulté, terrain, période, pays, région ou département. Une liste sans case cochée reste neutre. Recherchez un code ou un nom et retrouvez vos combinaisons dans les préréglages nommés, mémorisés par page.</p>
           </article>
           <article class="card reveal">
             <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></g></svg>
@@ -385,11 +351,23 @@
     <!-- Parcours -->
     <section id="parcours" class="section">
       <div class="wrap">
-        <h2 class="reveal">Une journée ou des vacances, cache par cache <span class="tag">Nouveau</span></h2>
+        <h2 class="reveal">Une journée ou des vacances, cache par cache</h2>
         <p class="section-lead reveal">
           La page «&nbsp;Parcours&nbsp;» rejoue une sortie ou un séjour dans l'ordre de votre passage&nbsp;:
           le géocacheur va d'étape en étape, l'heure avance, et chaque cache apparaît à son arrivée.
+          Rejouez le voyage sur la carte 2D ou prenez de la hauteur avec le survol 3D.
         </p>
+
+        <article id="survol-3d" class="flyover card reveal" aria-labelledby="survol-3d-title">
+          <h3 id="survol-3d-title">Vos parcours en 3D <span class="tag">Nouveau</span></h3>
+          <p>La bascule 2D / 3D remplace le plan par une carte en relief. La caméra suit le géocacheur sur un fond aérien ou topographique, avec les étapes, les photos et les fiches du voyage.</p>
+          <ul class="points">
+            <li><strong>Cinq styles de survol</strong>&nbsp;: Randonnée, Balade, Cinéma, Panorama et Grands voyages. Un point de départ pour régler la caméra, le relief, l'ombrage et l'éclairage selon l'heure.</li>
+            <li><strong>La caméra se règle en pause</strong>&nbsp;: inclinaison, zoom, orientation et douceur des mouvements. Glisser pivote le regard&nbsp;; un double-clic le réaligne. La vidéo conserve le regard choisi.</li>
+            <li><strong>Une préparation au choix</strong>&nbsp;: démarrage rapide, lecture fluide ou préparation complète des cartes. Les tuiles non déjà en cache ont besoin d'Internet.</li>
+            <li><strong>Un export image par image</strong>, avec musique, cartons et panneaux. Un bilan signale les problèmes connus avant le départ&nbsp;; chaque image attend ses tuiles, et une panne durable du fond interrompt l'export avec un message.</li>
+          </ul>
+        </article>
 
         <figure class="shot reveal">
           <div class="shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -423,14 +401,16 @@
         </article>
 
         <ul class="points reveal">
-          <li><strong>Traces GPS</strong>&nbsp;: une trace GPX, même partielle, donne les vrais passages et le vrai chemin. Un tracé prévu sans heures (Visorando, IGN Rando…) guide aussi les trajets.</li>
+          <li><strong>Traces GPS</strong>&nbsp;: une trace GPX, même partielle, donne les vrais passages et le vrai chemin. L'heure locale est résolue journée par journée, y compris les changements d'heure, pour recaler étapes et photos. Un tracé prévu sans heures (Visorando, IGN Rando…) guide aussi les trajets.</li>
           <li><strong>GPS Garmin</strong>&nbsp;: branché, il donne l'heure exacte de chaque trouvaille et de chaque DNF logués sur le terrain, ajoute les caches pas encore loguées en ligne et propose ses traces du séjour.</li>
           <li><strong>Vos photos</strong> se rattachent aux étapes par leur heure et leur position, et s'affichent pendant la lecture&nbsp;: près de l'étape, en carte postale ou en polaroïd, en bande de vignettes ou en diaporama.</li>
           <li><strong>Itinéraires réels</strong>, en option&nbsp;: à pied, à vélo ou en voiture, le trait suit les routes et les chemins d'OpenStreetMap — les sentiers de randonnée si vous le souhaitez —, et peut prendre la couleur du mode de déplacement. Des points de passage corrigent un trajet à la main.</li>
           <li><strong>Mise en scène</strong>&nbsp;: caméra qui suit le géocacheur, nuit et cartons réglables à chaque nouvelle journée, fiche des caches, points favoris et DNF mis en avant, heure et kilomètres à l'écran. Les thèmes fournis ont leur habillage de parcours.</li>
+          <li><strong>Un habillage propre au voyage</strong>&nbsp;: les choix de style, de cartons et de vue 3D peuvent être personnalisés pour chaque parcours. Ils suivent sa duplication et ses exports.</li>
           <li><strong>Panneaux et images</strong>, comme sur la carte principale&nbsp;: les statistiques comptent les trouvailles du parcours, les images apparaissent aux vraies dates du voyage.</li>
           <li><strong>Compléter depuis geocaching.com</strong>&nbsp;: le favori «&nbsp;Mes logs&nbsp;» relit les seules caches du parcours — coordonnées corrigées, points favoris, photos de vos logs —, et le favori «&nbsp;Lab Caches&nbsp;» récupère les étapes Adventure Lab de ces dates.</li>
           <li><strong>À garder</strong>&nbsp;: vidéo avec un chapitre par journée (liste prête pour YouTube), itinéraire en GPX pour un GPS, sauvegarde complète du parcours et de ses photos.</li>
+          <li><strong>Des archives complètes</strong>&nbsp;: l'import conserve les photos et les traces entières, même après raccourcissement d'un GPX. Les suggestions de séjours tiennent compte des journées déjà couvertes par vos parcours enregistrés.</li>
         </ul>
       </div>
     </section>
@@ -480,6 +460,8 @@
           <li>Le <strong>pseudo de chaque visiteur</strong> flotte un instant près de la cache qu'il vient de trouver, dans l'un des huit styles proposés — ou réduit à ses initiales, ou masqué.</li>
           <li>La taille des points peut suivre la <strong>popularité de la cache</strong>, et une lueur signale l'activité récente.</li>
           <li>Des <strong>statistiques de poseur</strong>&nbsp;: part de favoris, trouveurs fidèles, délai avant la première trouvaille, caches en attente de maintenance.</li>
+          <li>Sur la page Statistiques, retrouvez vos <strong>premiers trouveurs et délais de FTF</strong>, les caches endormies, la fidélité des visiteurs, les frises de vie et la fréquentation de vos caches mois par mois.</li>
+          <li>Le tableau <strong>«&nbsp;Une de mes caches&nbsp;»</strong> rassemble les chiffres d'une cache ou d'une série. Il s'ouvre aussi depuis un graphique ou le lien de la bulle d'une de vos caches sur la carte.</li>
         </ul>
       </div>
     </section>
@@ -502,11 +484,13 @@
         <ul class="points reveal">
           <li><strong>Une galerie de questions</strong> («&nbsp;Suis-je en avance sur l'an dernier&nbsp;?&nbsp;», «&nbsp;Ma meilleure année&nbsp;»…) ou un éditeur pour composer les vôtres&nbsp;: barres, courbes, anneaux, radars, calendriers, cartes par zones.</li>
           <li><strong>Toutes vos sources</strong>&nbsp;: trouvailles, DNF, caches posées, logs reçus sur vos caches, jeux du mode Évolution — avec, pour ces derniers, la survie des caches par année de pose, la pyramide du parc, la popularité ou l'activité des poseurs.</li>
+          <li><strong>Les caches d'une zone</strong>&nbsp;: classements par favoris, trouvailles ou altitude, et grille Jasmer par mois de publication dans les bases Évolution.</li>
           <li><strong>Comparer des périodes</strong>&nbsp;: cette année contre la précédente, à date égale, avec une projection «&nbsp;à ce rythme&nbsp;»&nbsp;; ou chaque année côte à côte, et les caps franchis marqués sur les courbes.</li>
           <li><strong>Défis et records</strong>&nbsp;: matrice D/T, calendrier des 366 jours, grille Jasmer, plus longue série, meilleure journée, objectifs avec date estimée.</li>
           <li><strong>Retour à la carte</strong>&nbsp;: un clic sur une valeur ouvre la carte filtrée, et un graphique peut devenir un panneau de la vidéo.</li>
           <li><strong>À montrer</strong>&nbsp;: export PNG ou SVG, image du tableau entier, impression, mode présentation plein écran, et vidéo du tableau en musique, au format paysage ou portrait.</li>
           <li><strong>Thèmes de couleurs</strong> propres à la page, fournis ou à composer, pour toute la page ou un seul tableau de bord.</li>
+          <li><strong>Actualisation à la demande</strong> quand les sources ont changé, et sept copies quotidiennes restaurables des tableaux de bord, créées à leur premier enregistrement de la journée.</li>
         </ul>
       </div>
     </section>
@@ -547,7 +531,7 @@
         <h2 class="reveal">Un projet en version alpha</h2>
         <p class="reveal">
           MyGCFlow fonctionne, mais il reste jeune&nbsp;: la version actuelle
-          est la <strong class="js-version">0.0.10</strong>. Attendez-vous à des bugs, à des réglages qui
+          est la <strong class="js-version">0.0.11</strong>. Attendez-vous à des bugs, à des réglages qui
           changent d'une version à l'autre et à une interface encore en rodage.
         </p>
         <ul class="facts reveal">
@@ -600,7 +584,7 @@
         <img class="download-icon reveal" src="assets/img/mygcflow-symbole.svg" alt="" width="88" height="88">
         <h2 class="reveal">Télécharger MyGCFlow</h2>
         <p class="reveal" id="release-info">
-          Dernière version&nbsp;: <strong class="js-version">0.0.10</strong>, pour Windows et Linux.
+          Dernière version&nbsp;: <strong class="js-version">0.0.11</strong>, pour Windows et Linux.
         </p>
         <div class="actions center reveal">
           <a class="btn" id="dl-setup" href="https://github.com/TherionAcribus/MyGCFlow/releases/latest">Installeur <span class="btn-meta" id="dl-setup-meta">.exe</span></a>

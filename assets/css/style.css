@@ -347,6 +347,10 @@ code {
 .split-figure img, .duo img { width: 100%; height: auto; border-radius: 12px; outline: 1px solid var(--border); }
 .split-figure figcaption, .duo figcaption { margin-top: 8px; font-size: 0.85rem; color: var(--muted); text-align: center; }
 
+/* Survol 3D intégré à la présentation des parcours. */
+.flyover { margin-top: 28px; scroll-margin-top: 16px; }
+.flyover h3 { font-size: 1.35rem; }
+
 /* Mode Évolution */
 .duo { display: grid; gap: 20px; margin-top: 2em; }
 @media (min-width: 820px) { .duo { grid-template-columns: 1fr 1fr; } }
