@@ -42,12 +42,7 @@ MyGCFlow-identite/    kit d'identité complet (source, non utilisé directement 
   y compris ses liens et sa date, pour ne pas faire régresser une page préparée
   pour une sortie ou servie avant le rafraîchissement du cache GitHub.
 - **Feuille de route** : section `#a-venir` de `index.html`.
-- **Préparation de la 0.0.11** : les pages FR/EN sont rédigées comme pour sa
-  sortie, avec les nouveautés intégrées à Parcours, aux filtres et aux
-  statistiques, et des valeurs de repli à `0.0.11`. **Conserver ces changements
-  locaux, sans push ni déploiement, jusqu'à la publication réelle de la
-  version.** Source éditoriale : `../GCMap/docs/release_notes/0.0.11.md`.
-  Le survol 3D est accessible depuis l'accroche par l'ancre `#survol-3d`.
+- **Survol 3D** : accessible depuis l'accroche par l'ancre `#survol-3d`.
 - **Thèmes** : un `<li>` par thème dans `.gallery-thumbs` (lien vers l'image, `data-name`,
   `data-caption`).
 
