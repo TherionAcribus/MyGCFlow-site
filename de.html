@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyGCFlow · Ihre Geocaches auf einer animierten Karte</title>
+  <meta name="description" content="MyGCFlow spielt Ihre Geocaches, Adventure-Lab-Stationen und DNFs auf einer animierten Karte nach. Erleben Sie Ihre Touren Cache für Cache noch einmal, in 2D oder im 3D-Überflug, exportieren Sie Videos und entdecken Sie Statistiken zu Ihren Funden und eigenen Caches. Kostenlose Anwendung für Windows und Linux, im Alpha-Stadium.">
+  <meta name="theme-color" content="#082747">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MyGCFlow">
+  <meta property="og:description" content="Ihre Geocaches auf einer animierten Karte, Ihre Touren im 3D-Überflug, Ihre Videos und Statistiken zu Ihren Funden und eigenen Caches.">
+  <link rel="canonical" href="https://www.detourgeocaching.com/app/GCMap/de.html">
+  <meta property="og:url" content="https://www.detourgeocaching.com/app/GCMap/de.html">
+  <meta property="og:image" content="https://www.detourgeocaching.com/app/GCMap/assets/img/mygcflow-social-1280x640.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <link rel="alternate" hreflang="fr" href="https://www.detourgeocaching.com/app/GCMap/">
+  <link rel="alternate" hreflang="en" href="https://www.detourgeocaching.com/app/GCMap/en.html">
+  <link rel="alternate" hreflang="de" href="https://www.detourgeocaching.com/app/GCMap/de.html">
+
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preload" href="assets/fonts/montserrat-600-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Zum Inhalt springen</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#" aria-label="MyGCFlow, zurück nach oben">
+        <img src="assets/img/mygcflow-logo-horizontal-fond-sombre.svg" alt="MyGCFlow" width="150" height="48">
+      </a>
+      <nav class="nav" aria-label="Abschnitte">
+        <a href="#principe">Prinzip</a>
+        <a href="#themes">Designs</a>
+        <a href="#reglages">Einstellungen</a>
+        <a href="#parcours">Touren</a>
+        <a href="#evolution">Entwicklung</a>
+        <a href="#statistiques">Statistiken</a>
+        <a href="#video">Video</a>
+        <a class="nav-github" href="https://github.com/TherionAcribus/MyGCFlow" aria-label="Quellcode auf GitHub">
+          <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        </a>
+        <a href="index.html" hreflang="fr" lang="fr">FR</a>
+        <a href="en.html" hreflang="en" lang="en">EN</a>
+        <a class="btn btn-small" href="#telecharger">Herunterladen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- Accroche -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="badge"><span class="badge-dot" aria-hidden="true"></span>Version <span class="js-version">0.0.11</span> · Windows und Linux</p>
+          <h1>Ihre Geocaches, nachgespielt auf einer&nbsp;Karte.</h1>
+          <p class="lead">
+            MyGCFlow liest Ihre Pocket Query &bdquo;My&nbsp;Finds&ldquo; und lässt Ihre Caches
+            &ndash; auf Wunsch auch Ihre Adventure-Lab-Stationen &ndash; Tag für Tag wieder erscheinen,
+            im Design Ihrer Wahl. Auch ein Ausflug oder ein Urlaub lässt sich Cache für Cache
+            nachspielen, in der Reihenfolge Ihres Besuchs. Anschließend exportieren Sie die Animation
+            als Video und sehen sich Ihre Funde in Diagrammen an.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#telecharger">Herunterladen</a>
+            <a class="btn btn-ghost" href="https://github.com/TherionAcribus/MyGCFlow">Quellcode auf GitHub</a>
+          </div>
+          <p class="fineprint">Kostenlos. Ein kleines persönliches Projekt, noch ganz am Anfang.</p>
+          <p class="fineprint"><a href="#survol-3d">Neu: Überfliegen Sie Ihre Touren in 3D.</a></p>
+        </div>
+
+        <!-- Vidéo exportée par l'application elle-même (capture rapide, thème
+             Cinématique), à partir d'un fichier de caches fictives. Elle ne démarre
+             que par JavaScript, et jamais si l'animation réduite est demandée. -->
+        <figure class="demo">
+          <div class="demo-frame">
+            <video id="demo-video" muted loop playsinline preload="none"
+                   poster="assets/img/app/apercu-cinematique.webp" width="1040" height="562"
+                   aria-label="MyGCFlow-Animation: Caches erscheinen auf einer dunklen Karte Westeuropas, mit einem Zähler und einem Datum">
+              <source src="assets/video/apercu-cinematique.webm" type="video/webm">
+              <source src="assets/video/apercu-cinematique.mp4" type="video/mp4">
+            </video>
+            <button class="demo-toggle" id="demo-toggle" type="button" hidden aria-pressed="false">
+              <svg class="icon-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+              <svg class="icon-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+              <span class="demo-toggle-label">Pause</span>
+            </button>
+          </div>
+          <figcaption>Mit MyGCFlow exportiertes Video (Design &bdquo;Cinématique&ldquo;), mit erfundenen Caches.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Principe -->
+    <section id="principe" class="section">
+      <div class="wrap">
+        <h2 class="reveal">So funktioniert es</h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Geocaches laden</h3>
+            <p>
+              Exportieren Sie die Pocket Query &bdquo;My&nbsp;Finds&ldquo; auf geocaching.com und laden Sie
+              die Datei <code>.gpx</code> oder <code>.zip</code>, oder ziehen Sie sie auf die Seite. Ihre
+              Adventure-Lab-Stationen und Ihre Logs (DNFs, eigene Caches) können dazukommen:
+              Browser-Lesezeichen holen sie von geocaching.com. Filtern Sie nach Typ, Größe,
+              Schwierigkeit, Gelände, Zeitraum oder Land.
+            </p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Ein Design wählen</h3>
+            <p>
+              Gehen Sie von einem mitgelieferten Design aus und passen Sie Kartengrundlage, Punkte,
+              Erscheinungsblitz, Titel und Zähler an. Auf Wunsch kommen Statistik-Panels, eigene
+              Bilder oder eingefärbte Gebiete hinzu. Speichern Sie das Ergebnis unter eigenem Namen.
+            </p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Vorschau, dann Export</h3>
+            <p>
+              Wählen Sie den Zeitraum und das Tempo, fügen Sie auf Wunsch Musik hinzu,
+              prüfen Sie das Ergebnis am Bildschirm &ndash; die Zeitleiste bringt die Karte zu jedem Tag &ndash;
+              und exportieren Sie dann das Video.
+            </p>
+          </li>
+        </ol>
+        <p class="note reveal">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg>
+          <span>
+            Ihre Daten bleiben auf Ihrem Computer. Die Anwendung läuft lokal und öffnet sich in Ihrem
+            Browser. Karten und Relief nutzen das Internet für Kacheln, die noch nicht zwischengespeichert sind.
+            Wenn Sie für eine Tour echte Routen aktivieren, werden die Positionen ihrer Stationen an den
+            gewählten Routing-Dienst gesendet. Ihre Logs werden von einem Lesezeichen in Ihrem eigenen
+            Browser gelesen und direkt an die Anwendung geschickt. Bei den Lab Caches tauscht das Abrufen
+            der Positionen nur Adventure-Kennungen mit dem öffentlichen Dienst lab2gpx aus &ndash; niemals
+            eine Kontokennung &ndash; und lässt sich in den Optionen abschalten.
+          </span>
+        </p>
+      </div>
+    </section>
+
+    <!-- L'application -->
+    <section id="application" class="section section-alt">
+      <div class="wrap">
+        <h2 class="reveal">So sieht die Anwendung aus</h2>
+        <p class="section-lead reveal">
+          Auf der einen Seite die Karte, auf der anderen die Einstellungen: Jede Änderung ist sofort zu sehen.
+        </p>
+
+        <figure class="shot reveal">
+          <div class="shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <img src="assets/img/app/interface-themes.webp" width="1440" height="900" loading="lazy"
+               alt="Bildschirmfoto von MyGCFlow: links eine mit bunten Punkten übersäte Karte Westeuropas; rechts der Reiter Stil mit der Liste der Designs und ihren Vorschaubildern.">
+          <figcaption>Der Reiter Stil und die Liste der Designs. Bildschirmfoto mit erfundenen Caches.</figcaption>
+        </figure>
+
+        <ul class="points reveal">
+          <li><strong>Fünf Seiten</strong> über die Kopfzeile: Meine Geocaches, Entwicklung, Meine eigenen Caches, Touren und Statistiken.</li>
+          <li><strong>Reiter im Arbeitsablauf</strong>: Daten, Stil, Animation &amp; Video, dann Statistiken, Bilder und Zonen, um die Karte auszuschmücken.</li>
+          <li><strong>Die Wiedergabe immer griffbereit</strong>: Vorschau, Export, Pause oder Stopp über die obere Leiste, und eine Zeitleiste, um zu jedem Tag zu springen.</li>
+          <li><strong>Mehrere Bildschirmaufteilungen</strong> und Vollbild, helle oder dunkle Oberfläche, auf Französisch, Englisch oder Deutsch, mit integrierter Anleitung.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Thèmes -->
+    <section id="themes" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Die mitgelieferten Designs</h2>
+        <p class="section-lead reveal">
+          Ein Design bündelt alle visuellen Einstellungen. Diese hier werden mit der Anwendung geliefert;
+          jedes lässt sich bearbeiten, duplizieren, als JSON exportieren oder importieren. Alle außer Default
+          gestalten auch die Seite Touren: Stationen, Linie, Cache-Karten und passende Texttafeln.
+        </p>
+
+        <!-- Chaque vignette est un lien vers l'image : sans JavaScript, il l'ouvre ;
+             avec, main.js l'affiche dans le cadre du dessus.
+             Pour ajouter un thème : dupliquer un <li>, changer href, src et data-caption. -->
+        <div class="gallery reveal" id="gallery">
+          <figure class="gallery-main">
+            <img id="gallery-image" src="assets/img/app/theme-carnet-aquarelle.webp" width="1040" height="497"
+                 alt="Design &bdquo;Carnet Aquarelle&ldquo;, Animation läuft">
+            <figcaption>
+              <strong id="gallery-name">Carnet Aquarelle</strong>
+              <span id="gallery-caption">Aquarell-Hintergrund und Geocaching-Symbole.</span>
+            </figcaption>
+          </figure>
+          <ul class="gallery-thumbs">
+            <li><a href="assets/img/app/theme-carnet-aquarelle.webp" data-name="Carnet Aquarelle" data-caption="Aquarell-Hintergrund und Geocaching-Symbole." aria-current="true"><img src="assets/img/app/theme-carnet-aquarelle.webp" width="1040" height="497" loading="lazy" alt="Carnet Aquarelle"></a></li>
+            <li><a href="assets/img/app/theme-randonnee-topo.webp" data-name="Randonnée Topo" data-caption="Wanderkarte mit Wegen und Relief, Symbole, gestrichelte Route."><img src="assets/img/app/theme-randonnee-topo.webp" width="1040" height="497" loading="lazy" alt="Randonnée Topo"></a></li>
+            <li><a href="assets/img/app/theme-road-trip.webp" data-name="Road Trip" data-caption="OpenStreetMap, orange Punkte und Route in Bögen. Auf einer Tour eine Farbe pro Tag."><img src="assets/img/app/theme-road-trip.webp" width="1040" height="497" loading="lazy" alt="Road Trip"></a></li>
+            <li><a href="assets/img/app/theme-found-it.webp" data-name="Found it!" data-caption="Die Smileys der „Found it“-Logs und Sternblitze."><img src="assets/img/app/theme-found-it.webp" width="1040" height="497" loading="lazy" alt="Found it!"></a></li>
+            <li><a href="assets/img/app/theme-coups-de-coeur.webp" data-name="Coups de cœur" data-caption="Farben nach Cache-Typ, rosa Funkeln. Auf einer Tour heben sich nur die Caches ab, denen Sie einen Favoritenpunkt gegeben haben."><img src="assets/img/app/theme-coups-de-coeur.webp" width="1040" height="497" loading="lazy" alt="Coups de cœur"></a></li>
+            <li><a href="assets/img/app/theme-ammo-box.webp" data-name="Ammo Box" data-caption="Relief-Hintergrund, khakifarbene Dreiecke und ein Messingblitz."><img src="assets/img/app/theme-ammo-box.webp" width="1040" height="497" loading="lazy" alt="Ammo Box"></a></li>
+            <li><a href="assets/img/app/theme-gpsr.webp" data-name="GPSr" data-caption="Hellgrauer Hintergrund, kleine dunkelgrüne Punkte und ein Echoblitz, wie auf einem GPS-Bildschirm."><img src="assets/img/app/theme-gpsr.webp" width="1040" height="497" loading="lazy" alt="GPSr"></a></li>
+            <li><a href="assets/img/app/theme-atlas-vintage.webp" data-name="Atlas Vintage" data-caption="Sepiafarbene Vektorkarte, wie ein alter Atlas."><img src="assets/img/app/theme-atlas-vintage.webp" width="1040" height="497" loading="lazy" alt="Atlas Vintage"></a></li>
+            <li><a href="assets/img/app/theme-default.webp" data-name="Default" data-caption="OpenStreetMap und Farben nach Cache-Typ: das Ausgangsdesign."><img src="assets/img/app/theme-default.webp" width="1040" height="497" loading="lazy" alt="Default"></a></li>
+            <li><a href="assets/img/app/theme-encre-papier.webp" data-name="Encre &amp; Papier" data-caption="Schwarz-weißer Hintergrund, Tintenpunkte."><img src="assets/img/app/theme-encre-papier.webp" width="1040" height="497" loading="lazy" alt="Encre &amp; Papier"></a></li>
+            <li><a href="assets/img/app/theme-nocturne-neon.webp" data-name="Nocturne Neon" data-caption="Schwarze Meere, rosa Rautenblitze."><img src="assets/img/app/theme-nocturne-neon.webp" width="1040" height="497" loading="lazy" alt="Nocturne Neon"></a></li>
+            <li><a href="assets/img/app/theme-cinematique.webp" data-name="Cinématique" data-caption="Dunkle Vektorkarte, pulsierender Blitz. Das Design aus dem Video oben auf der Seite."><img src="assets/img/app/theme-cinematique.webp" width="1040" height="497" loading="lazy" alt="Cinématique"></a></li>
+            <li><a href="assets/img/app/theme-presentation-impact.webp" data-name="Présentation Impact" data-caption="OpenStreetMap, große, gut sichtbare quadratische Blitze."><img src="assets/img/app/theme-presentation-impact.webp" width="1040" height="497" loading="lazy" alt="Présentation Impact"></a></li>
+          </ul>
+        </div>
+        <p class="fineprint reveal">Bildschirmfotos der Anwendung mitten in der Animation, mit derselben Datei erfundener Caches.</p>
+      </div>
+    </section>
+
+    <!-- Réglages -->
+    <section id="reglages" class="section section-alt">
+      <div class="wrap">
+        <h2 class="reveal">Was Sie einstellen können</h2>
+        <p class="section-lead reveal">Alles wird in der Oberfläche eingestellt, ohne eine Zeile zu schreiben.</p>
+        <p class="reveal">Chips auf der Karte fassen die aktiven Filter zusammen und lassen sich entfernen. Die Zähler berücksichtigen die übrigen Kriterien, die Datumsangaben bieten Kurzwahlen, und auf dem Standard belassene Grenzen folgen Ihren Daten. Entwicklung und Meine eigenen Caches merken sich jeweils ihre Auswahl und ihre Voreinstellungen.</p>
+
+        <div class="features">
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></g></svg>
+            <h3>Kartengrundlagen</h3>
+            <p>OpenStreetMap, Toner hell oder dunkel, Aquarell, Gelände, Wandern, die IGN-Karte in Frankreich &ndash; auf Wunsch mit Schummerung und Höhenlinien &ndash; oder eine Vektorkarte, deren Farben und Linienstärke Sie selbst wählen.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="8" r="3"/><path d="M17 5l3.5 6h-7zM5 16h5v5H5z"/><circle cx="17" cy="18" r="2.5"/></g></svg>
+            <h3>Punkte</h3>
+            <p>Vektorformen oder Symbole (Geocaching, Smiley), Größe, Rand, und feste Farben oder Farben nach Cache-Typ.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><circle cx="12" cy="12" r="6"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></g></svg>
+            <h3>Erscheinungsblitz</h3>
+            <p>Der Effekt beim Erscheinen eines Caches: Kreis, Puls mit Welle, Stern, Funkeln, Quadrat, Raute… mit Größe, Dauer und Farbe.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h7M7 14h4"/></g></svg>
+            <h3>Titel und Infos</h3>
+            <p>Ein Titel und ein Feld mit der Anzahl der Caches und dem aktuellen Datum, dazu eine optionale Legende. Text, Rahmen, Schatten und Position werden über Reiter eingestellt, oder in CSS, wenn Sie möchten.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></g></svg>
+            <h3>Tempo und Musik</h3>
+            <p>Stellen Sie die Geschwindigkeit in Tagen pro Sekunde oder die Länge des fertigen Videos ein. Ein Musikstück &ndash; oder mehrere mit Überblendung &ndash; kann den Takt vorgeben, mit Schleife, angeglichener Lautstärke und gewähltem Anfangs- und Endpunkt.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></g></svg>
+            <h3>Video-Export</h3>
+            <p>Schnelle Aufnahme im Browser oder Bild-für-Bild-Rendering, von ffmpeg zusammengesetzt, langsamer, aber gleichmäßiger. Ausgabeauflösung bis 4K.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3"/><circle cx="12" cy="12" r="3"/></g></svg>
+            <h3>Kameraverfolgung <span class="tag">Experimentell</span></h3>
+            <p>Die Ansicht gleitet zu den Caches des Tages &ndash; oder folgt fortlaufend der Spitze der Route &ndash; und zoomt bei einem großen Sprung heraus. Vier Dynamikstufen.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M14 17h6M17 14v6"/></g></svg>
+            <h3>Filter</h3>
+            <p>Haken Sie die Werte an, die Sie behalten möchten: Typ, Größe, Schwierigkeit, Gelände, Zeitraum, Land, Region oder Departement. Ohne angehakte Kästchen schränkt eine Liste nichts ein. Suchen Sie nach Code oder Name und speichern Sie Kombinationen als benannte Voreinstellungen, für jede Seite getrennt.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></g></svg>
+            <h3>Lab Caches</h3>
+            <p>Ihre Adventure-Lab-Stationen kommen wie Funde auf die Karte: Import mit einem Klick über ein Browser-Lesezeichen oder per Datei, Positionen automatisch abgerufen, Zähler, Route und Video inklusive.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.6-6-11a6 6 0 0112 0c0 5.4-6 11-6 11z"/><path d="M10 8l4 4M14 8l-4 4"/></g></svg>
+            <h3>DNFs und eigene Caches</h3>
+            <p>Aus Ihren Logs erhalten Ihre DNFs eine eigene Ebene unter Ihren Funden und verblassen, sobald der Cache doch gefunden ist. Auch Ihre eigenen Caches können erscheinen, vom Legen bis zur Archivierung.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></g></svg>
+            <h3>Bilder auf der Karte</h3>
+            <p>Avatar, Vereinslogo, Foto: bis zu vier Bilder auf der Karte und im Video, mit Form, Rahmen, Schatten und einem Erscheinen an einem Datum oder bei Ihrem 1000. Fund.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M6 9v6M18 9v6"/><circle cx="12" cy="12" r="2.5"/></g></svg>
+            <h3>Zeitleiste</h3>
+            <p>Unter der Karte bringt ein Klick oder Ziehen Karte, Zähler und Statistiken zu jedem beliebigen Tag. Die Griffe legen Anfangs- und Enddatum neu fest. Sie erscheint nie im Video.</p>
+          </article>
+        </div>
+
+        <article class="split reveal">
+          <div class="split-text">
+            <h3>Die Route des Geocachers</h3>
+            <p>
+              Auf Wunsch verbindet eine Linie die Caches von einem Tag zum nächsten und erreicht die neuen,
+              sobald sie erscheinen. Weite Sprünge werden als Bögen gezeichnet, wie ein Flug.
+              Farbe, Stärke, Muster, Leuchten und die verblassende Spur werden im Design eingestellt.
+            </p>
+            <p class="fineprint">
+              Die Route ist ein Anhaltspunkt: Sie wird aus den Daten rekonstruiert, ohne die echte
+              Reihenfolge der Besuche zu kennen, und folgt weder Straßen noch Gelände.
+            </p>
+          </div>
+          <figure class="split-figure">
+            <img src="assets/img/app/trajet.webp" width="1040" height="497" loading="lazy"
+                 alt="Dunkle Karte, auf der blaue Bögen Gruppen von Caches zwischen Frankreich und seinen Nachbarländern verbinden.">
+            <figcaption>Vorschau der berechneten Route, Voreinstellung für die ganze Reise. Erfundene Caches.</figcaption>
+          </figure>
+        </article>
+
+        <article class="split reveal">
+          <div class="split-text">
+            <h3>Statistiken, die sich füllen</h3>
+            <p>
+              Bis zu sechs Panels zählen mit der Animation mit und erscheinen im Video:
+              Schwierigkeits-/Geländematrix, Jasmer-Raster, Kalender mit 366 Tagen, Balkendiagramme,
+              Bar Chart Race, Ringdiagramme, Fortschrittskurve, Kennzahlen&hellip;
+            </p>
+            <p>
+              Verankern Sie sie in einer Ecke oder platzieren Sie sie mit der Maus. Jedes kann Ihre Funde,
+              Ihre DNFs oder Ihre eigenen Caches zählen.
+            </p>
+          </div>
+          <figure class="split-figure">
+            <img src="assets/img/app/panneaux-stats.webp" width="1040" height="464" loading="lazy"
+                 alt="Dunkle Karte mitten in der Animation, mit drei Panels: einer Schwierigkeits-/Geländematrix, einer Fortschrittskurve und einem Balkendiagramm der Cache-Typen.">
+            <figcaption>Drei Panels mitten in der Animation, Design &bdquo;Cinématique&ldquo;. Erfundene Caches.</figcaption>
+          </figure>
+        </article>
+
+        <article class="split reveal">
+          <div class="split-text">
+            <h3>Ihre Gebiete in Farbe</h3>
+            <p>
+              Länder, Regionen oder Departements färben sich mit Ihren Funden ein, auf der Karte und
+              im Video. Die Farbe folgt der Anzahl der Funde oder ihrer Dichte, den abgedeckten oder
+              fehlenden D/T-Kombinationen, dem Datum des ersten Fundes oder dem Anteil der Caches
+              eines Gebiets, die Sie gefunden haben. Ein Vergleichsdatum zeigt, was sich seitdem geändert hat.
+            </p>
+            <p class="fineprint">
+              Departements, Landkreise und Entsprechungen für Frankreich, Deutschland, das Vereinigte
+              Königreich, Irland und die Vereinigten Staaten; anderswo Länder und Regionen, oder überall
+              ein Raster aus Zellen.
+            </p>
+          </div>
+          <figure class="split-figure">
+            <img src="assets/img/app/zones.webp" width="1040" height="464" loading="lazy"
+                 alt="Helle Karte Westeuropas, auf der Departements und Regionen blau eingefärbt sind, dunkler bei vielen Funden, mit einer Legende in fünf Klassen.">
+            <figcaption>Voreinstellung &bdquo;Meine Eroberung&ldquo;, &bdquo;Nur Zonen&ldquo;. Erfundene Caches.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- Parcours -->
+    <section id="parcours" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Ein Ausflug oder ein Urlaub, Cache für Cache</h2>
+        <p class="section-lead reveal">
+          Die Seite &bdquo;Touren&ldquo; spielt einen Ausflug oder eine Reise in der Reihenfolge Ihres
+          Besuchs nach: Der Geocacher zieht von Station zu Station, die Uhr läuft, und jeder Cache
+          erscheint bei der Ankunft. Spielen Sie die Reise auf der 2D-Karte nach oder heben Sie mit dem 3D-Überflug ab.
+        </p>
+
+        <article id="survol-3d" class="flyover card reveal" aria-labelledby="survol-3d-title">
+          <h3 id="survol-3d-title">Ihre Touren in 3D <span class="tag">Neu</span></h3>
+          <p>Der Umschalter 2D / 3D ersetzt den Plan durch eine Reliefkarte. Die Kamera folgt dem Geocacher über einer Luftbild- oder topografischen Kartengrundlage, mit den Stationen, Fotos und Cache-Karten der Reise.</p>
+          <ul class="points">
+            <li><strong>Fünf Überflugstile</strong>: Wandern, Spaziergang, Kino, Panorama und Weite Reisen. Ein Ausgangspunkt, um Kamera, Relief, Schummerung und Beleuchtung nach der Tageszeit einzustellen.</li>
+            <li><strong>Die Kamera wird in der Pause eingestellt</strong>: Neigung, Zoom, Ausrichtung und Weichheit der Bewegungen. Ziehen dreht den Blick, ein Doppelklick richtet ihn wieder aus. Das Video behält den gewählten Blick.</li>
+            <li><strong>Vorbereitung nach Wahl</strong>: schneller Start, flüssige Wiedergabe oder vollständige Vorbereitung der Karten. Kacheln, die noch nicht zwischengespeichert sind, brauchen Internet.</li>
+            <li><strong>Export Bild für Bild</strong>, mit Musik, Texttafeln und Panels. Eine Prüfung meldet bekannte Probleme vor dem Start; jedes Bild wartet auf seine Kacheln, und ein anhaltender Ausfall der Kartengrundlage bricht den Export mit einer Meldung ab.</li>
+          </ul>
+        </article>
+
+        <figure class="shot reveal">
+          <div class="shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <img src="assets/img/app/interface-parcours.webp" width="1440" height="900" loading="lazy"
+               alt="Bildschirmfoto der Seite Touren von MyGCFlow: links eine Karte des Lac d'Annecy mit zwanzig nummerierten Stationen; rechts die Tour &bdquo;Trois jours au lac d'Annecy&ldquo; und die Liste der Stationen vom Samstag, mit ihrer geschätzten Uhrzeit und dem Fußweg dazwischen.">
+          <figcaption>Ein dreitägiger Aufenthalt und seine zwanzig Stationen (französische Oberfläche). Bildschirmfoto mit erfundenen Caches.</figcaption>
+        </figure>
+
+        <article class="split reveal">
+          <div class="split-text">
+            <h3>Reihenfolge und Uhrzeiten, rekonstruiert</h3>
+            <p>
+              Die Datei &bdquo;My&nbsp;Finds&ldquo; enthält weder die echte Uhrzeit noch die echte Reihenfolge Ihrer Funde.
+              MyGCFlow leitet sie aus der Reihenfolge ab, in der Sie Ihre Logs geschrieben haben, aus der
+              Uhrzeit Ihrer Lab-Stationen und aus der Geografie, und markiert geschätzte Uhrzeiten mit einem &bdquo;&asymp;&ldquo;.
+            </p>
+            <p>
+              Was es nicht erraten kann, korrigieren Sie: eine Station verschieben &ndash; oder mehrere auf
+              einmal &ndash;, eine Uhrzeit festlegen, einen Cache ausschließen, einen vergessenen Fund hinzufügen,
+              einen Parkplatz, ein Hotel oder eine Basis auf der Karte setzen.
+            </p>
+            <p class="fineprint">
+              Ohne GPS-Track oder Garmin-GPS bleiben Reihenfolge und Uhrzeiten eine Rekonstruktion: plausibel, nicht sicher.
+            </p>
+          </div>
+          <figure class="split-figure">
+            <img src="assets/img/app/parcours-lecture.webp" width="1040" height="464" loading="lazy"
+                 alt="Wiedergabe angehalten in der Altstadt von Annecy: ein Wanderer-Symbol erreicht Station 6, deren Karte Namen und Schwierigkeit/Gelände anzeigt; eine blaue Linie folgt den Straßen von Station 1 bis 5.">
+            <figcaption>Wiedergabe angehalten: Fußweg, Cache-Karte, Uhrzeit und Kilometer. Erfundene Caches.</figcaption>
+          </figure>
+        </article>
+
+        <ul class="points reveal">
+          <li><strong>Tage, die sich leicht umordnen lassen</strong>: Verknüpfen Sie Caches mit einem Parkplatz zu einer Runde, mit Rückkehr zum Auto; setzen Sie diesen Parkplatz mit einer Geste aus der Sprechblase eines Caches; kehren Sie die Reihenfolge eines Tages oder einer Auswahl um, verschieben Sie Stationen mit der Tastatur. Die Übersicht jedes Tages zeigt Uhrzeiten, Dauer und Kilometer nach Verkehrsmittel.</li>
+          <li><strong>GPS-Tracks</strong>: Ein GPX-Track, auch ein unvollständiger, liefert die echten Durchgangszeiten und den echten Weg. Die Ortszeit wird Tag für Tag bestimmt, Zeitumstellungen inbegriffen, um Stationen und Fotos abzugleichen. Auch eine geplante Route ohne Uhrzeiten (Visorando, IGN Rando&hellip;) leitet die Wegstrecken.</li>
+          <li><strong>Garmin-GPS</strong>: Angeschlossen liefert es die genaue Uhrzeit jedes im Gelände geloggten Fundes und DNF, fügt die noch nicht online geloggten Caches hinzu und bietet seine Tracks der Reise an.</li>
+          <li><strong>Ihre Fotos</strong> werden den Stationen nach Uhrzeit und Ort zugeordnet und erscheinen während der Wiedergabe: neben der Station, als Postkarte oder Polaroid, als Vorschaubildstreifen oder als Diashow.</li>
+          <li><strong>Echte Routen</strong>, optional: Zu Fuß, mit dem Fahrrad oder mit dem Auto folgt die Linie den Straßen und Wegen von OpenStreetMap &ndash; auf Wunsch den Wanderwegen &ndash; und kann die Farbe des Verkehrsmittels annehmen. Wegpunkte korrigieren eine Strecke von Hand.</li>
+          <li><strong>Inszenierung</strong>: eine Kamera, die dem Geocacher folgt, Nacht und einstellbare Texttafeln bei jedem neuen Tag, Cache-Karten, hervorgehobene Favoritenpunkte und DNFs, Uhrzeit und Kilometer auf dem Bildschirm. Die mitgelieferten Designs bringen ihre eigene Tour-Gestaltung mit.</li>
+          <li><strong>Eine eigene Gestaltung für jede Reise</strong>: Stil, Texttafeln und 3D-Ansicht lassen sich für jede Tour anpassen. Diese Entscheidungen folgen ihr beim Duplizieren und Exportieren.</li>
+          <li><strong>Panels und Bilder</strong>, wie auf der Hauptkarte: Die Statistiken zählen die Funde der Tour, die Bilder erscheinen an den echten Daten der Reise.</li>
+          <li><strong>Ergänzen von geocaching.com</strong>: Das Lesezeichen &bdquo;Meine Logs&ldquo; liest nur die Caches der Tour &ndash; korrigierte Koordinaten, Favoritenpunkte, die Fotos Ihrer Logs &ndash;, und das Lesezeichen &bdquo;Lab Caches&ldquo; holt die Adventure-Lab-Stationen dieser Tage.</li>
+          <li><strong>Zum Aufbewahren</strong>: ein Video mit einem Kapitel pro Tag (Liste fertig für YouTube), die Route als GPX für ein GPS-Gerät, eine vollständige Sicherung der Tour und ihrer Fotos.</li>
+          <li><strong>Vollständige Archive</strong>: Der Import behält Fotos und vollständige Tracks, auch nach dem Kürzen einer GPX-Datei. Die Reisevorschläge berücksichtigen die Tage, die Ihre gespeicherten Touren bereits abdecken.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Mode Évolution -->
+    <section id="evolution" class="section section-alt">
+      <div class="wrap">
+        <h2 class="reveal">Ein weiterer Modus: die Entwicklung eines Gebiets</h2>
+        <p class="section-lead reveal">
+          Statt Ihrer eigenen Caches animieren Sie alle Caches einer Region.
+        </p>
+
+        <div class="duo">
+          <figure class="reveal">
+            <img src="assets/img/app/evolution-classique.webp" width="1040" height="464" loading="lazy"
+                 alt="OpenStreetMap-Karte einer Region, übersät mit tausenden kleinen Punkten, mit dem Datum und der Anzahl aktiver Caches.">
+            <figcaption>Design &bdquo;Évolution Classique&ldquo;.</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="assets/img/app/evolution-nuit.webp" width="1040" height="464" loading="lazy"
+                 alt="Dieselbe Region auf dunklem Hintergrund: gelbe Punkte und Ringe, wo Caches erscheinen oder verschwinden.">
+            <figcaption>Design &bdquo;Évolution Nuit&ldquo;. Erfundenes Gebiet und erfundene Caches.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="points reveal">
+          <li>Jeder Cache <strong>erscheint an seinem Legedatum</strong> und <strong>verschwindet bei der Archivierung</strong>; der Zähler verfolgt die Anzahl aktiver Caches.</li>
+          <li>Die Daten stammen aus <strong>CSV-Exporten</strong> des Gebiets (GC-Code, Koordinaten, Daten). Mehrere Dateien werden zu einer Datenbank zusammengeführt, die sich später mit einem neueren Export ergänzen lässt.</li>
+          <li><strong>GPX-Export</strong> im Pocket-Query-Format, der ganzen Datenbank oder nur der gefilterten Auswahl.</li>
+          <li>Dieser Modus hat <strong>eigene Designs</strong> für tausende Punkte, einen eigenen Blitz für das Verschwinden sowie eigene Statistik-Panels und eingefärbte Gebiete.</li>
+          <li>Korrigierte Koordinaten werden nie verwendet, damit ein Video keine Mystery-Finals verrät.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Mes poses -->
+    <section id="poses" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Für Owner: das Leben Ihrer Caches</h2>
+        <p class="section-lead reveal">
+          Die Seite &bdquo;Meine eigenen Caches&ldquo; animiert Ihre Caches und die Besuche anderer Spieler,
+          anhand Ihrer Geocaching-Logs.
+        </p>
+
+        <ul class="points reveal">
+          <li>Jeder Cache <strong>erscheint beim Legen</strong>, dann folgen Funde, Favoriten und DNFs der Besucher, Wartung und Archivierung.</li>
+          <li>Der <strong>Name jedes Besuchers</strong> schwebt einen Moment neben dem Cache, den er gerade gefunden hat, in einem von acht Stilen &ndash; oder auf Initialen gekürzt, oder ausgeblendet.</li>
+          <li>Die Größe der Punkte kann der <strong>Beliebtheit des Caches</strong> folgen, und ein Leuchten markiert jüngste Aktivität.</li>
+          <li><strong>Owner-Statistiken</strong>: Favoritenquote, treue Finder, Wartezeit bis zum ersten Fund, Caches, die auf Wartung warten.</li>
+          <li>Auf der Statistikseite entdecken Sie Ihre <strong>Erstfinder und FTF-Fristen</strong>, schlafende Caches, die Treue der Besucher, Lebenszeitleisten und die Aktivität auf Ihren Caches Monat für Monat.</li>
+          <li>Das Dashboard <strong>&bdquo;Einer meiner Caches&ldquo;</strong> fasst die Zahlen eines Caches oder einer Serie zusammen. Es öffnet sich auch aus einem Diagramm oder über den Link in der Sprechblase eines Ihrer Caches auf der Karte.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Statistiques -->
+    <section id="statistiques" class="section section-alt">
+      <div class="wrap">
+        <h2 class="reveal">Eine Statistikseite</h2>
+        <p class="section-lead reveal">
+          Dashboards mit Diagrammen, aus all Ihren Daten, ohne Karte.
+        </p>
+
+        <figure class="shot reveal">
+          <div class="shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <img src="assets/img/app/page-statistiques.webp" width="1440" height="900" loading="lazy"
+               alt="Bildschirmfoto der Statistikseite von MyGCFlow: drei Kennzahlen, ein Balkendiagramm der Funde pro Jahr, eine Fortschrittskurve und ein Vergleich mit dem Vorjahr.">
+          <figcaption>Das Start-Dashboard, auf Französisch. Bildschirmfoto mit erfundenen Caches.</figcaption>
+        </figure>
+
+        <ul class="points reveal">
+          <li><strong>Eine Galerie von Fragen</strong> (&bdquo;Bin ich dem Vorjahr voraus?&ldquo;, &bdquo;Mein bestes Jahr&ldquo;&hellip;) oder ein Editor für eigene Diagramme: Balken, Kurven, Ringe, Radare, Kalender, Gebietskarten.</li>
+          <li><strong>Alle Ihre Quellen</strong>: Funde, DNFs, eigene Caches, auf Ihren Caches empfangene Logs, Entwicklungs-Datensätze &ndash; bei Letzteren mit dem Überleben der Caches nach Legejahr, der Alterspyramide, der Beliebtheit oder der Aktivität der Owner.</li>
+          <li><strong>Die Caches eines Gebiets</strong>: Ranglisten nach Favoriten, Funden oder Höhe und ein Jasmer-Raster nach Veröffentlichungsmonat in den Entwicklungs-Datensätzen.</li>
+          <li><strong>Zeiträume vergleichen</strong>: dieses Jahr gegen das vorige, bis heute, mit einer Hochrechnung &bdquo;bei diesem Tempo&ldquo;; oder alle Jahre nebeneinander, mit markierten Meilensteinen auf den Kurven.</li>
+          <li><strong>Herausforderungen und Rekorde</strong>: D/T-Matrix, Kalender mit 366 Tagen, Jasmer-Raster, längste Serie, bester Tag, Ziele mit geschätztem Datum.</li>
+          <li><strong>Zurück zur Karte</strong>: Ein Klick auf einen Wert öffnet die gefilterte Karte, und ein Diagramm kann zum Video-Panel werden.</li>
+          <li><strong>Zum Vorzeigen</strong>: Export als PNG oder SVG, ein Bild des ganzen Dashboards, Druck, Präsentationsmodus im Vollbild und ein Video des Dashboards mit Musik, im Quer- oder Hochformat.</li>
+          <li><strong>Farbdesigns</strong> für die Seite, mitgeliefert oder selbst erstellt, für die ganze Seite oder ein einzelnes Dashboard.</li>
+          <li><strong>Aktualisieren auf Wunsch</strong>, wenn sich die Quellen geändert haben, und sieben wiederherstellbare Tagessicherungen der Dashboards, angelegt beim ersten Speichern des Tages.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Vidéo -->
+    <section id="video" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Vollständige Videos</h2>
+        <p class="section-lead reveal">Mit MyGCFlow aufgenommene Animationen.</p>
+
+        <!-- Pour changer de vidéo, remplacer data-youtube-id. Pour en ajouter une,
+             dupliquer ce bloc <figure>. -->
+        <figure class="video reveal" data-youtube-id="0N4ljMRQwww">
+          <button class="video-facade" type="button" aria-label="Video „Entwicklung der Caches“ abspielen (YouTube)">
+            <img src="assets/img/mygcflow-logo-horizontal-fond-sombre.svg" alt="" width="1280" height="640" loading="lazy">
+            <span class="video-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+            </span>
+          </button>
+          <figcaption>Entwicklungsmodus: die Caches eines Gebiets bis Mai 2015. Das Video wird erst beim Klick von YouTube geladen.</figcaption>
+        </figure>
+
+        <figure class="video reveal" data-youtube-id="OY7B0ChPWco">
+          <button class="video-facade" type="button" aria-label="Video „Signal Technique“ abspielen (YouTube)">
+            <img src="assets/img/mygcflow-logo-horizontal-fond-sombre.svg" alt="" width="1280" height="640" loading="lazy">
+            <span class="video-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+            </span>
+          </button>
+          <figcaption>Design &bdquo;Signal Technique&ldquo;. Das Video wird erst beim Klick von YouTube geladen.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Alpha -->
+    <section id="alpha" class="section section-alt">
+      <div class="wrap narrow">
+        <h2 class="reveal">Ein Projekt im Alpha-Stadium</h2>
+        <p class="reveal">
+          MyGCFlow funktioniert, ist aber noch jung: Die aktuelle Version ist die
+          <strong class="js-version">0.0.11</strong>. Rechnen Sie mit Fehlern, mit Einstellungen, die sich
+          von einer Version zur nächsten ändern, und mit einer Oberfläche, die noch verfeinert wird.
+        </p>
+        <ul class="facts reveal">
+          <li>Windows und Linux.</li>
+          <li>
+            Die Anwendung ist noch nicht signiert: Beim ersten Start zeigt Windows SmartScreen
+            eine Warnung an.
+          </li>
+          <li>
+            Rückmeldungen sind willkommen: über mein
+            <a href="https://www.geocaching.com/p/?guid=b19d6e80-a3cd-49f5-8bad-35351a14681c">Geocaching-Profil</a>,
+            per E-Mail an <a href="mailto:at_mop@hotmail.com?subject=MyGCFlow">at_mop@hotmail.com</a>
+            oder über die <a href="https://github.com/TherionAcribus/MyGCFlow/issues">GitHub-Issues</a>.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Feuille de route -->
+    <section id="a-venir" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Was noch zu tun ist</h2>
+        <p class="section-lead reveal">Die nächsten Baustellen, ohne versprochenes Datum.</p>
+
+        <div class="roadmap">
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M4 17v2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-2"/></g></svg>
+            <h3>Neue Importe</h3>
+            <p>Neue Quellen importieren: Google Fotos, Ihre Google-Maps-Zeitachse, Garmin-Uhren und weitere.</p>
+          </article>
+
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18c1.5 1.3 3 1.3 4.5 0s3-1.3 4.5 0 3 1.3 4.5 0 3-1.3 4.5 0M5 15l1-5h12l1 5M9 10V6h6v4M12 3v3"/></g></svg>
+            <h3>Zug, Flugzeug und Fähre</h3>
+            <p>Neue Verkehrsmittel in den Touren, zusätzlich zu Fußweg, Fahrrad und Auto.</p>
+          </article>
+
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M9 2v1M3 8H2M4.8 3.8l.7.7M13.2 3.8l-.7.7"/><path d="M8 20h9a3.5 3.5 0 0 0 0-7 5 5 0 0 0-9.6 1.5A2.8 2.8 0 0 0 8 20z"/></g></svg>
+            <h3>Das Wetter der Touren</h3>
+            <p>In einer Tour das Wetter Ihrer Tage wiederfinden.</p>
+          </article>
+
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="2"/><path d="M13 9.5h5M13 13h3M6 15.5h5"/></g></svg>
+            <h3>Individuelle Cache-Karten</h3>
+            <p>Die Cache-Karten an den Typ oder andere Kriterien anpassen.</p>
+          </article>
+
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></g></svg>
+            <h3>Eine Suche</h3>
+            <p>Eine Suche, auch nach Adresse, um direkt zu einem Ort auf der Karte zu gelangen.</p>
+          </article>
+
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></g></svg>
+            <h3>Neue Karten</h3>
+            <p>Neue Kartengrundlagen, um Ihre Animationen abwechslungsreicher zu gestalten.</p>
+          </article>
+
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M9 16l2 2 4-4"/></g></svg>
+            <h3>Challenge-Caches</h3>
+            <p>Challenge-Caches besser behandeln, angefangen bei ihren Daten, damit sie im richtigen Moment der Animation erscheinen.</p>
+          </article>
+
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16v4M17 18h4"/></g></svg>
+            <h3>Neue Effekte</h3>
+            <p>Die Auswahl an Effekten für die Animation erweitern.</p>
+          </article>
+
+          <article class="card reveal">
+            <svg class="card-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.9l7.6-3.8M8.2 13.1l7.6 3.8"/></g></svg>
+            <h3>Designs teilen</h3>
+            <p>Jedem ermöglichen, seine besten Designs anderen Nutzern anzubieten. Die Form steht noch nicht fest.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Téléchargement -->
+    <section id="telecharger" class="section download">
+      <div class="wrap narrow center">
+        <img class="download-icon reveal" src="assets/img/mygcflow-symbole.svg" alt="" width="88" height="88">
+        <h2 class="reveal">MyGCFlow herunterladen</h2>
+        <p class="reveal" id="release-info">
+          Neueste Version: <strong class="js-version">0.0.11</strong>, für Windows und Linux.
+        </p>
+        <div class="actions center reveal">
+          <a class="btn" id="dl-setup" href="https://github.com/TherionAcribus/MyGCFlow/releases/latest">Installationsprogramm <span class="btn-meta" id="dl-setup-meta">.exe</span></a>
+          <a class="btn btn-ghost" id="dl-portable" href="https://github.com/TherionAcribus/MyGCFlow/releases/latest">Portable Version <span class="btn-meta" id="dl-portable-meta">.zip</span></a>
+          <a class="btn btn-ghost" id="dl-linux" href="https://github.com/TherionAcribus/MyGCFlow/releases/latest">Linux-Version <span class="btn-meta" id="dl-linux-meta">.tar.gz</span></a>
+        </div>
+        <details class="download-hashes" id="download-hashes" hidden>
+          <summary>SHA-256-Prüfsummen</summary>
+          <p class="hash-intro">
+            Um eine Datei nach dem Herunterladen zu prüfen, vergleichen Sie die von Ihrem System
+            berechnete Prüfsumme mit der hier angegebenen.
+          </p>
+          <div class="hash-list">
+            <div class="hash-row" id="hash-row-setup" hidden><span>Windows-Installationsprogramm</span><code id="hash-setup"></code></div>
+            <div class="hash-row" id="hash-row-portable" hidden><span>Windows portabel</span><code id="hash-portable"></code></div>
+            <div class="hash-row" id="hash-row-linux" hidden><span>Linux</span><code id="hash-linux"></code></div>
+          </div>
+          <p class="hash-help">
+            Unter Windows: <code>Get-FileHash .\datei</code> in PowerShell.
+            Unter Linux: <code>sha256sum datei</code>.
+          </p>
+        </details>
+        <p class="fineprint reveal">
+          Unter Windows ist nichts weiter zu installieren: Python und ffmpeg sind enthalten.
+          Unter Linux wird nur Python benötigt; ffmpeg und die übrigen Werkzeuge sind optional.
+          Unter Windows klicken Sie beim ersten Start auf &bdquo;Weitere Informationen&ldquo; und dann
+          auf &bdquo;Trotzdem ausführen&ldquo;.
+          Die Anwendung wohnt im Infobereich der Taskleiste: Dort öffnen Sie sie wieder
+          oder beenden sie.
+          <br>
+          <a href="https://github.com/TherionAcribus/MyGCFlow/releases">Versionshinweise und ältere Versionen</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <img src="assets/img/mygcflow-logo-horizontal-fond-sombre.svg" alt="MyGCFlow" width="125" height="40">
+      <p>
+        <a href="https://github.com/TherionAcribus/MyGCFlow">GitHub</a>
+        · <a href="https://github.com/TherionAcribus/MyGCFlow/issues">Ein Problem melden</a>
+        · <a href="https://www.geocaching.com/p/?guid=b19d6e80-a3cd-49f5-8bad-35351a14681c">Geocaching-Profil</a>
+        · <a href="mailto:at_mop@hotmail.com?subject=MyGCFlow">at_mop@hotmail.com</a>
+      </p>
+      <p>
+        Inspiriert von <a href="https://github.com/GarenKreiz/Geocaching-Animation">Geocaching-Animation</a>
+        von GarenKreiz, von dem die Idee stammt, seine Caches Tag für Tag nachzuspielen.
+      </p>
+      <p class="footer-legal">
+        MyGCFlow ist nicht mit Groundspeak / Geocaching.com verbunden.
+        Kartengrundlagen der Bildschirmfotos: ©&nbsp;OpenStreetMap-Mitwirkende, Stadia Maps, Stamen Design,
+        OpenMapTiles; Grenzen Natural Earth; Routen FOSSGIS.
+        Schriftart Montserrat unter der <a href="assets/fonts/Montserrat-OFL.txt">SIL-OFL-Lizenz</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

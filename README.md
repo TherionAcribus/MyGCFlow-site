@@ -16,10 +16,11 @@ sauf la récupération de la dernière version publiée.
 
 ```
 index.html            la page, en français
-en.html               la même page, en anglais (liens croisés FR/EN dans la nav)
+en.html               la même page, en anglais
+de.html               la même page, en allemand (liens croisés FR/EN/DE dans la nav)
 assets/css/style.css  styles (couleurs du kit en variables, mode sombre automatique)
 assets/js/main.js     vidéo d'accroche, galerie des thèmes, vidéo YouTube,
-                      dernière version, apparitions (chaînes FR/EN selon <html lang>)
+                      dernière version, apparitions (chaînes FR/EN/DE selon <html lang>)
 .htaccess             renvoie 404 sur /.git* (le docroot est un clone git)
 assets/fonts/         Montserrat 600–800, réduite aux caractères latins (22 Ko)
 assets/img/           logos et favicons copiés depuis le kit

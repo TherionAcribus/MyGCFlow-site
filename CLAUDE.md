@@ -29,8 +29,9 @@ l'app se fait dans son propre dépôt, avec ses propres commits.
 
 ## Le site
 
-Statique, sans build ni dépendance : `index.html` (FR), `en.html` (EN),
-`assets/css/style.css`, `assets/js/main.js` (chaînes FR/EN selon `lang`).
+Statique, sans build ni dépendance : `index.html` (FR), `en.html` (EN), `de.html` (DE),
+`assets/css/style.css`, `assets/js/main.js` (chaînes FR/EN/DE selon `lang`).
+Une modification de contenu se reporte dans les trois pages.
 Organisation et points de modification dans `README.md` ; déploiement o2switch
 par SSH via `outils/deploy.sh`.
 

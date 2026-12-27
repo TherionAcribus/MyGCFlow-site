@@ -4,8 +4,8 @@
 
   const REPO = "TherionAcribus/MyGCFlow";
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const lang = document.documentElement.lang === "en" ? "en" : "fr";
-  const locale = lang === "en" ? "en-GB" : "fr-FR";
+  const lang = ["en", "de"].includes(document.documentElement.lang) ? document.documentElement.lang : "fr";
+  const locale = { fr: "fr-FR", en: "en-GB", de: "de-DE" }[lang];
   const dateFormat = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric" });
   const STR = {
     fr: {
@@ -20,6 +20,13 @@
       themeAlt: (name) => `"${name}" theme, animation in progress`,
       videoTitle: "MyGCFlow demo video",
       releaseInfo: (version, published) => [`Latest release: `, version, `, published on ${published}, for Windows and Linux.`],
+      sizeUnit: "MB",
+    },
+    de: {
+      play: "Abspielen",
+      themeAlt: (name) => `Design „${name}“, Animation läuft`,
+      videoTitle: "Demo-Video von MyGCFlow",
+      releaseInfo: (version, published) => [`Neueste Version: `, version, `, veröffentlicht am ${published}, für Windows und Linux.`],
       sizeUnit: "MB",
     },
   }[lang];
